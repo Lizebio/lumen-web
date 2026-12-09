@@ -1,6 +1,6 @@
 {
  "versao": "0.9.1",
- "notas": "Trajes do VRoid viraram itens com status. Chefes sempre deixam um traje raro. Criador de personagem novo: zoom no rosto, cor livre, cor da roupa e desfazer. Cabelos corrigidos. Proteção contra morte por lag. Falas das missões em inglês e espanhol.",
+ "notas": "Roupas viraram itens com raridade e bônus. Chefes sempre deixam um traje raro. Criador de personagem novo: zoom no rosto, cor livre, cor da roupa e desfazer. Cabelos corrigidos. Proteção contra morte por lag. Missões em inglês e espanhol.",
  "arquivos": [
   {
    "nome": "VentosDeLumen.exe",

@@ -3,263 +3,233 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ventos de Lumen — MMO hardcore numa torre de 30 andares</title>
-<meta name="description" content="Ventos de Lumen: MMO online hardcore em estilo anime. Suba 30 andares, enfrente chefes, crie seu personagem e sobreviva — a morte é permanente.">
-<meta property="og:title" content="Ventos de Lumen">
-<meta property="og:description" content="MMO hardcore em estilo anime. 30 andares. Uma vida.">
-<meta property="og:image" content="https://lizebio.github.io/lumen-web/site/img/ponte.webp">
+<title>Ventos de Lumen — Jogue agora</title>
+<meta name="description" content="Ventos de Lumen: MMO online hardcore em estilo anime. Suba 30 andares da Torre, crie seu personagem e sobreviva.">
+<meta property="og:title" content="Ventos de Lumen — Jogue agora">
+<meta property="og:image" content="https://lizebio.github.io/lumen-web/site/img/ilha.webp">
 <link rel="icon" href="jogar/index.icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--bg2:#111a30;--ink:#e9edf7;--dim:#9aa8c8;--gold:#f0d08a;--gold2:#c99a3e;--sky:#7cc4ff;--line:rgba(255,255,255,.08)}
+:root{--gold1:#ffe9a8;--gold2:#e8b04a;--gold3:#a8661c;--cream:#fff8e8;--cream2:#f3e2bd;--ink:#4a2f14;--ink2:#7a5630}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);overflow-x:hidden;background:#2a1838}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:.3s}
-nav.solid{background:rgba(11,16,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.logo{font-family:Cinzel,serif;font-weight:800;letter-spacing:.08em;color:var(--gold);font-size:18px}
-nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:14px;color:var(--dim)}
-nav ul a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font-weight:800;letter-spacing:.02em;transition:.2s;border:1px solid transparent}
-.btn-gold{background:linear-gradient(180deg,#f6dc9c,#c99a3e);color:#2a1a04;box-shadow:0 10px 30px rgba(240,208,138,.25)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(240,208,138,.4)}
-.btn-ghost{border-color:rgba(255,255,255,.25);color:var(--ink);background:rgba(255,255,255,.04)}
-.btn-ghost:hover{background:rgba(255,255,255,.1)}
-.btn-sm{padding:9px 16px;font-size:14px}
-/* hero */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,16,32,.85),rgba(11,16,32,.35) 55%,rgba(11,16,32,.05)),linear-gradient(180deg,rgba(11,16,32,.1) 60%,var(--bg))}
-.hero .wrap{position:relative;z-index:2}
-.kicker{color:var(--sky);font-weight:800;letter-spacing:.25em;font-size:13px;text-transform:uppercase}
-h1{font-family:Cinzel,serif;font-weight:800;font-size:clamp(44px,8vw,96px);line-height:1;margin:14px 0 18px;background:linear-gradient(180deg,#fff6dc,#f0d08a 55%,#c99a3e);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px rgba(240,208,138,.15)}
-.tag{font-size:clamp(18px,2.2vw,22px);color:#d6ddef;max-width:560px}
-.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.meta{margin-top:18px;color:var(--dim);font-size:13px}
-.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;color:var(--dim);font-size:12px;letter-spacing:.2em;animation:b 2s infinite}
-@keyframes b{50%{transform:translate(-50%,6px)}}
-/* sections */
-section{padding:110px 0}
-.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
-h2{font-family:Cinzel,serif;font-size:clamp(30px,4vw,46px);margin:10px 0 16px;line-height:1.15}
-.lead{color:var(--dim);font-size:18px;max-width:640px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-60px;position:relative;z-index:3}
-.stat{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;backdrop-filter:blur(6px)}
-.stat b{display:block;font-family:Cinzel,serif;font-size:36px;color:var(--gold)}
-.stat span{color:var(--dim);font-size:14px}
-.split{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.split.rev{grid-template-columns:1fr 1.05fr}
-.split.rev .media{order:2}
-.media{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.media:hover img{transform:scale(1.03)}
-ul.ticks{list-style:none;margin-top:22px;display:grid;gap:12px}
-ul.ticks li{padding-left:30px;position:relative;color:#d6ddef}
-ul.ticks li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:14px;top:2px}
-.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
-.feat{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
-.feat:hover{transform:translateY(-4px);border-color:rgba(240,208,138,.35)}
-.feat .ic{font-size:28px}
-.feat h3{font-size:19px;margin:10px 0 6px}
-.feat p{color:var(--dim);font-size:15px}
-.band{background:linear-gradient(180deg,var(--bg),#0f1830 40%,var(--bg))}
-/* creator tabs */
-.tabs{display:flex;gap:8px;margin:26px 0 18px}
-.tabs button{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--dim);padding:9px 16px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
-.tabs button.on{background:rgba(240,208,138,.15);border-color:var(--gold2);color:var(--gold)}
-.creator-img{aspect-ratio:16/9}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:180px;gap:14px;margin-top:40px}
-.gal a{border-radius:14px;overflow:hidden;border:1px solid var(--line);position:relative}
-.gal img{width:100%;height:100%;object-fit:cover;transition:.5s}
-.gal a:hover img{transform:scale(1.06)}
-.gal a span{position:absolute;left:12px;bottom:10px;font-weight:800;font-size:13px;text-shadow:0 2px 8px #000}
-.g1{grid-column:span 4;grid-row:span 2}.g2{grid-column:span 2;grid-row:span 1}.g3{grid-column:span 2}.g4{grid-column:span 3;grid-row:span 2}.g5{grid-column:span 3;grid-row:span 2}
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}
-.lb img{max-width:92vw;max-height:88vh;border-radius:10px}
-/* download */
-.dl{background:radial-gradient(ellipse at 50% 0%,rgba(124,196,255,.15),transparent 60%),var(--bg2);border:1px solid var(--line);border-radius:24px;padding:56px;text-align:center}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0;text-align:left}
-.step{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:20px}
-.step>b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#2a1a04;font-weight:900;margin-bottom:8px}
-.step p{color:var(--dim);font-size:15px}
-.req{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;color:var(--dim);font-size:14px;margin-top:22px}
-#ver{color:var(--gold)}
-/* faq */
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none}
-summary::after{content:"+";float:right;color:var(--gold)}
-details[open] summary::after{content:"–"}
-details p{color:var(--dim);margin-top:10px}
-footer{padding:50px 0;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
-.reveal.in{opacity:1;transform:none}
-@media (max-width:900px){
- nav ul{display:none}.stats{grid-template-columns:repeat(2,1fr)}.split,.split.rev{grid-template-columns:1fr;gap:30px}.split.rev .media{order:0}
- .feats,.steps{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}.gal a{grid-column:span 1!important;grid-row:span 1!important}
- .dl{padding:32px 20px}section{padding:80px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+#sky{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,#5a7ad0 0%,#b98ad8 22%,#f6a6b8 42%,#ffc98a 60%,#ffe3a8 72%,#f7b0a8 100%)}
+#night{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,#140c2e,#3a2458 55%,#7a3a62);opacity:0}
+#clouds{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:22px;padding:10px 26px;background:rgba(20,14,40,.72);backdrop-filter:blur(8px);color:#fff}
+.top .brand{font-family:"Lilita One";font-size:20px;letter-spacing:.04em;background:linear-gradient(#fff6c8,#f0b040);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top nav{display:flex;gap:20px;font-weight:800;font-size:14px;opacity:.85}
+.top nav a:hover{color:var(--gold1)}
+.top .sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-weight:900;padding:9px 18px;font-size:14px}
+.pill.blue{background:linear-gradient(#5aa8ff,#2a6ad8);color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+.hero{position:relative;height:100vh;min-height:720px;overflow:hidden}
+.ilha{position:absolute;left:50%;top:52%;width:min(68vw,980px);transform:translate(-50%,-50%);animation:boia 7s ease-in-out infinite;filter:drop-shadow(0 40px 40px rgba(120,40,80,.35))}
+@keyframes boia{50%{transform:translate(-50%,calc(-50% - 16px))}}
+.ilhota{position:absolute;width:120px;height:60px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:linear-gradient(#9ad06a 0 22%,#b98a6a 22%,#7a5a4a);animation:boia2 6s ease-in-out infinite}
+.ilhota::after{content:"";position:absolute;left:30%;top:-26px;width:28px;height:30px;border-radius:50%;background:#7cc05a;box-shadow:22px 6px 0 -4px #6aae4a}
+@keyframes boia2{50%{translate:0 -12px}}
+.playnow{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font-family:"Lilita One";font-size:clamp(80px,17vw,250px);line-height:.9;letter-spacing:.02em;white-space:nowrap;color:rgba(255,255,255,.88);text-shadow:0 6px 0 rgba(200,120,140,.35),0 20px 60px rgba(255,255,255,.4);opacity:0;animation:sobe 1.2s 1s forwards;pointer-events:none}
+@keyframes sobe{from{opacity:0;transform:translate(-50%,-30%) scale(.9)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.logo{position:absolute;left:50%;top:15%;transform:translateX(-50%);text-align:center;opacity:0;animation:cai 1s .4s forwards;width:100%}
+@keyframes cai{from{opacity:0;transform:translate(-50%,-30px)}to{opacity:1;transform:translate(-50%,0)}}
+.logo small{display:block;font-family:"Lilita One";font-size:18px;color:#fff;letter-spacing:.3em;text-shadow:0 2px 0 #b05a7a}
+.logo b{display:block;font-family:"Lilita One";font-weight:400;font-size:clamp(46px,6vw,82px);line-height:1.05;color:#fff;-webkit-text-stroke:3px #3a6ad0;paint-order:stroke fill;text-shadow:0 5px 0 #2a4aa0,0 10px 20px rgba(40,30,90,.4)}
+.logo i{display:block;font-style:normal;font-weight:900;color:#fff;margin-top:8px;text-shadow:0 2px 6px rgba(120,40,80,.6)}
+.herois{position:absolute;bottom:-2%;left:50%;transform:translateX(-50%);display:flex;align-items:flex-end;pointer-events:none}
+.herois img{height:min(46vh,430px);filter:drop-shadow(0 10px 20px rgba(80,20,60,.4));opacity:0;animation:entra .9s forwards}
+.herois img:nth-child(1){animation-delay:1.5s;margin-right:-40px}.herois img:nth-child(2){animation-delay:1.7s;height:min(50vh,470px);z-index:2}.herois img:nth-child(3){animation-delay:1.9s;margin-left:-40px}
+@keyframes entra{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.ctas{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);display:flex;gap:16px;z-index:5}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:"Lilita One";font-size:22px;letter-spacing:.03em;padding:14px 34px;border-radius:999px;border:3px solid #fff3c8;color:#5a2e04;background:linear-gradient(#fff2b0,#f6c450 45%,#e09a2a);box-shadow:0 6px 0 #9a5a14,0 12px 30px rgba(120,50,10,.35);transition:.15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #9a5a14}
+.btn.alt{background:linear-gradient(#fdfaf2,#e7dcc6);color:#5a3a14;box-shadow:0 6px 0 #a08a68,0 12px 30px rgba(80,50,20,.25)}
+.sec{position:relative;padding:70px 20px}
+.frame{max-width:1120px;margin:0 auto;background:linear-gradient(var(--cream),var(--cream2));border-radius:28px;padding:44px clamp(18px,4vw,48px);position:relative;box-shadow:0 0 0 6px #fff3d2,0 0 0 10px var(--gold2),0 0 0 13px var(--gold3),0 30px 60px rgba(60,20,40,.35)}
+.ribbon{position:absolute;top:-26px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.ribbon span{font-family:"Lilita One";font-size:20px;color:#5a2e04;padding:9px 26px;border-radius:999px;background:linear-gradient(#fff2b0,#f0bc4c);border:3px solid #fff8d8;box-shadow:0 4px 0 #9a5a14;white-space:nowrap}
+.ribbon span.off{background:linear-gradient(#fdfaf2,#e2d6bc);box-shadow:0 4px 0 #a08a68;cursor:pointer}
+h2{font-family:"Lilita One";font-weight:400;font-size:clamp(28px,4vw,42px);color:#7a3a10;text-align:center;margin-bottom:6px}
+.sub{text-align:center;color:var(--ink2);font-weight:800;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border-radius:18px;overflow:hidden;border:3px solid #f0d8a0;box-shadow:0 6px 0 #e0c080;transition:.2s}
+.card:hover{transform:translateY(-5px) rotate(-.4deg)}
+.card .th{aspect-ratio:16/10;overflow:hidden;position:relative;background:#f8ecd0}
+.card .th img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:14px 16px 18px}
+.card h3{font-family:"Lilita One";font-weight:400;font-size:20px;color:#7a3a10}
+.card p{font-size:14.5px;color:var(--ink2);font-weight:600}
+.tag{position:absolute;top:10px;left:10px;font-weight:900;font-size:12px;color:#fff;background:#e2577a;padding:3px 10px;border-radius:999px;box-shadow:0 2px 0 #a8304e}
+.tag.g{background:#3aa860;box-shadow:0 2px 0 #1e7a3c}.tag.b{background:#3a7ae0;box-shadow:0 2px 0 #1e4aa8}
+.news{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center}
+.news .vid{border-radius:20px;overflow:hidden;border:4px solid #fff;box-shadow:0 0 0 3px var(--gold2),0 14px 30px rgba(80,40,10,.25)}
+.news .vid video{width:100%;display:block}
+.news h3{font-family:"Lilita One";font-weight:400;font-size:30px;color:#7a3a10}
+.news .v{display:inline-block;font-weight:900;color:#fff;background:#3a7ae0;border-radius:999px;padding:3px 12px;font-size:13px;margin-bottom:8px}
+.news ul{list-style:none;margin:12px 0 22px;display:grid;gap:8px}
+.news li{padding-left:28px;position:relative;font-weight:700;color:var(--ink2)}
+.news li::before{content:"★";position:absolute;left:0;color:var(--gold2)}
+.car{position:relative;max-width:880px;margin:0 auto}
+.car .vw{border-radius:20px;overflow:hidden;border:6px solid #fff;box-shadow:0 0 0 4px #8a5a3a,0 0 0 8px #c08a58,0 16px 30px rgba(60,30,10,.35);aspect-ratio:16/9;position:relative;background:#3a2a1a}
+.car .vw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.car .vw img.on{opacity:1}
+.car .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 20px;background:linear-gradient(transparent,rgba(30,15,5,.8));color:#fff;font-family:"Lilita One";font-size:22px}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:54px;height:54px;border-radius:50%;border:3px solid #fff3c8;background:linear-gradient(#fff2b0,#e09a2a);box-shadow:0 4px 0 #9a5a14;font-size:26px;color:#5a2e04;cursor:pointer;font-family:"Lilita One";z-index:3}
+.arr.l{left:-26px}.arr.r{right:-26px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.dots i{width:12px;height:12px;border-radius:50%;background:#e0c890;cursor:pointer}.dots i.on{background:var(--gold3)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:10px 0 30px}
+.step{background:#fff;border-radius:18px;padding:22px;border:3px dashed #f0d090;text-align:center;font-weight:700;color:var(--ink2)}
+.step b{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 10px;border-radius:50%;font-family:"Lilita One";font-weight:400;font-size:24px;color:#fff;background:linear-gradient(#ff8aa8,#e2577a);box-shadow:0 3px 0 #a8304e}
+.center{text-align:center}
+.req{margin-top:18px;font-weight:800;color:var(--ink2);font-size:14px}
+details{background:#fff;border-radius:14px;border:2px solid #f0d8a0;margin-bottom:10px;padding:14px 18px}
+summary{cursor:pointer;font-weight:900;color:#7a3a10;list-style:none}
+summary::after{content:"＋";float:right;color:var(--gold3)}
+details[open] summary::after{content:"－"}
+details p{margin-top:8px;font-weight:600;color:var(--ink2)}
+.city{height:260px;position:relative;margin-top:40px}
+.city svg{position:absolute;bottom:0;width:100%;height:100%}
+footer{background:#2a1a40;color:#bfb0d8;text-align:center;padding:30px 20px 40px;font-weight:700;font-size:14px}
+footer b{font-family:"Lilita One";font-weight:400;font-size:22px;color:#ffd880;display:block;margin-bottom:6px}
+.selo{position:fixed;right:22px;bottom:22px;z-index:45;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:"Lilita One";font-size:20px;line-height:1;color:#5a2e04;background:radial-gradient(circle at 35% 30%,#fff6c0,#f6c450 50%,#d88a20);border:4px solid #fff3c8;box-shadow:0 0 0 4px #a8661c,0 10px 24px rgba(0,0,0,.35);animation:pulsa 2.4s infinite}
+.selo:hover{animation:none;transform:scale(1.07)}
+@keyframes pulsa{50%{transform:scale(1.06) rotate(-3deg)}}
+.rv{opacity:0;transform:translateY(30px);transition:1s}.rv.in{opacity:1;transform:none}
+@media (max-width:820px){.top nav{display:none}.news{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.herois img{height:30vh!important}.ctas{flex-direction:column;bottom:3%}.btn{font-size:18px;padding:12px 26px}.arr.l{left:-8px}.arr.r{right:-8px}.selo{width:80px;height:80px;font-size:16px}.ilhota{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.playnow,.logo,.herois img{opacity:1}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div id="sky"></div><div id="night"></div><canvas id="clouds"></canvas>
 
-<nav id="nav">
-  <a class="logo" href="#">VENTOS DE LUMEN</a>
-  <ul><li><a href="#mundo">O mundo</a></li><li><a href="#criador">Personagem</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#baixar">Baixar</a></li><li><a href="#faq">Dúvidas</a></li></ul>
-  <a class="btn btn-gold btn-sm" href="#baixar">Baixar grátis</a>
-</nav>
-
-<header class="hero">
-  <img class="poster" src="site/img/cascata.webp" alt="">
-  <div class="wrap">
-    <div class="kicker">MMO online · estilo anime · hardcore</div>
-    <h1>Ventos de Lumen</h1>
-    <p class="tag">Uma torre de 30 andares. Milhares de monstros. <b>Uma única vida.</b> Suba com seus amigos — ou caia para sempre.</p>
-    <div class="cta">
-      <a class="btn btn-gold" href="baixar/VentosDeLumen-Launcher.zip">⬇ Baixar para Windows</a>
-      <a class="btn btn-ghost" href="jogar/">▶ Jogar demo no navegador</a>
-    </div>
-    <div class="meta">Grátis · Beta <span id="ver-top">0.9</span> · Windows 10/11 · atualização automática pelo launcher</div>
-  </div>
-  <div class="scroll">ROLE ↓</div>
+<header class="top">
+  <span class="brand">VENTOS DE LUMEN</span>
+  <nav><a href="#novidades">Novidades</a><a href="#jogo">O jogo</a><a href="#galeria">Galeria</a><a href="#baixar">Baixar</a><a href="#faq">Ajuda</a></nav>
+  <span class="sp"></span>
+  <a class="pill blue" href="#baixar">⬇ Baixar grátis</a>
 </header>
 
-<div class="wrap">
-  <div class="stats reveal">
-    <div class="stat"><b>30</b><span>andares com chefe próprio</span></div>
-    <div class="stat"><b>67</b><span>trajes para coletar</span></div>
-    <div class="stat"><b>36</b><span>penteados</span></div>
-    <div class="stat"><b>1</b><span>vida por personagem</span></div>
-  </div>
-</div>
-
-<section id="mundo">
-  <div class="wrap split">
-    <div class="media reveal"><img src="site/img/lago.webp" alt="Lago Espelho" loading="lazy"></div>
-    <div class="reveal">
-      <div class="eyebrow">O mundo</div>
-      <h2>Cada andar é um mundo novo</h2>
-      <p class="lead">Campos dourados, lagos espelhados, serras nevadas, pântanos de brumas e cavernas de lava. Explore, escale, plane com o vento e descubra segredos escondidos em cada canto da Torre.</p>
-      <ul class="ticks">
-        <li>Escalada livre, planador, nado e montarias</li>
-        <li>Clima e ciclo de dia e noite que mudam o mundo</li>
-        <li>Mapas que se revelam conforme você explora</li>
-      </ul>
-    </div>
+<section class="hero">
+  <div class="ilhota" style="left:9%;top:30%"></div>
+  <div class="ilhota" style="right:10%;top:24%;scale:.7;animation-delay:-2s"></div>
+  <div class="ilhota" style="right:20%;top:62%;scale:.5;animation-delay:-4s"></div>
+  <div class="playnow">JOGUE AGORA</div>
+  <img class="ilha" src="site/img/ilha.webp" alt="Casa flutuante sobre as cachoeiras">
+  <div class="logo"><small>MMO HARDCORE</small><b>Ventos de Lumen</b><i>Uma torre de 30 andares. Uma única vida.</i></div>
+  <div class="herois"><img src="site/img/heroi1.webp" alt=""><img src="site/img/heroi2.webp" alt=""><img src="site/img/heroi3.webp" alt=""></div>
+  <div class="ctas">
+    <a class="btn" href="baixar/VentosDeLumen-Launcher.zip">⬇ Baixar Launcher</a>
+    <a class="btn alt" href="jogar/">▶ Jogar no navegador</a>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap split rev">
-    <div class="media reveal"><video autoplay muted loop playsinline poster="site/img/combate.jpg" style="width:100%;display:block"><source src="site/img/combate.mp4" type="video/mp4"></video></div>
-    <div class="reveal">
-      <div class="eyebrow">Combate</div>
-      <h2>Ação rápida, sem pausa</h2>
-      <p class="lead">Combate em tempo real com esquiva, defesa, combos e habilidades de arma. Cada chefe tem uma mecânica própria — aprenda os padrões ou caia tentando.</p>
-      <ul class="ticks">
-        <li>9 tipos de arma: espada, katana, rapieira, lança, foice, arco e mais</li>
-        <li>Forja de Combos: monte sua própria sequência de golpes</li>
-        <li>Classes com kits prontos e magias elementais</li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="feats">
-      <div class="feat reveal"><div class="ic">💀</div><h3>Hardcore de verdade</h3><p>Morreu, acabou. Seu nome vai para o memorial. O Cristal da Segunda Chance é raro — use com sabedoria.</p></div>
-      <div class="feat reveal"><div class="ic">🛡️</div><h3>Proteção contra lag</h3><p>Se sua conexão travar antes da morte, o jogo percebe e te protege. Hardcore justo.</p></div>
-      <div class="feat reveal"><div class="ic">👥</div><h3>Grupos e guildas</h3><p>XP compartilhada, territórios, troca segura entre jogadores, correio e amigos.</p></div>
-      <div class="feat reveal"><div class="ic">⚔️</div><h3>Arena e duelos</h3><p>Arena ranqueada 1x1 e duelos sem morte permanente para provar quem é o melhor.</p></div>
-      <div class="feat reveal"><div class="ic">👗</div><h3>Trajes com poder</h3><p>Roupas são itens com raridade e bônus. Chefes sempre deixam um traje raro.</p></div>
-      <div class="feat reveal"><div class="ic">🎙️</div><h3>Chat de voz</h3><p>Voz por proximidade e no grupo. Ouça quem está perto de você na Torre.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="criador">
-  <div class="wrap split">
-    <div class="reveal">
-      <div class="eyebrow">Seu personagem</div>
-      <h2>Crie quem você quiser ser</h2>
-      <p class="lead">Criador no estilo anime com dezenas de penteados e trajes, cor livre para cabelo, olhos, pele e roupa, expressões e prévia em tempo real com animações.</p>
-      <div class="tabs" id="tabs">
-        <button class="on" data-i="site/img/criador_rosto.webp">Cabelo</button>
-        <button data-i="site/img/criador_roupa.webp">Roupa</button>
-        <button data-i="site/img/criador_cores.webp">Cores</button>
+<section class="sec" id="novidades">
+  <div class="frame rv">
+    <div class="ribbon"><span>Novidades</span></div>
+    <div class="news">
+      <div class="vid"><video autoplay muted loop playsinline poster="site/img/combate.jpg"><source src="site/img/combate.mp4" type="video/mp4"></video></div>
+      <div>
+        <span class="v">Versão <span id="ver">0.9.1</span></span>
+        <h3>Trajes, criador novo e muito mais!</h3>
+        <ul id="notas">
+          <li>Roupas viraram itens com raridade e bônus</li>
+          <li>Chefes sempre deixam um traje raro</li>
+          <li>Criador com zoom no rosto, cor livre e desfazer</li>
+          <li>Proteção contra morte por lag</li>
+          <li>Missões em inglês e espanhol</li>
+        </ul>
+        <a class="btn" href="#baixar" style="font-size:18px;padding:11px 26px">Atualizar agora</a>
       </div>
     </div>
-    <div class="media creator-img reveal"><img id="cimg" src="site/img/criador_rosto.webp" alt="Criador de personagem"></div>
   </div>
-  <div class="wrap"><div class="media reveal" style="margin-top:40px"><img src="site/img/cabelos.webp" alt="Penteados disponíveis" loading="lazy"></div></div>
 </section>
 
-<section id="galeria" class="band">
-  <div class="wrap">
-    <div class="eyebrow">Galeria</div>
-    <h2>Imagens do jogo</h2>
-    <div class="gal">
-      <a class="g1" href="site/img/ponte.webp"><img src="site/img/ponte.webp" alt="" loading="lazy"><span>Andar 1 — Campos de Lumen</span></a>
-      <a class="g2" href="site/img/magias.webp"><img src="site/img/magias.webp" alt="" loading="lazy"><span>Magias</span></a>
-      <a class="g3" href="site/img/covil.webp"><img src="site/img/covil.webp" alt="" loading="lazy"><span>Covil dos monstros</span></a>
-      <a class="g4" href="site/img/lago.webp"><img src="site/img/lago.webp" alt="" loading="lazy"><span>Lago Espelho</span></a>
-      <a class="g5" href="site/img/campo.webp"><img src="site/img/campo.webp" alt="" loading="lazy"><span>Exploração</span></a>
+<section class="sec" id="jogo">
+  <div class="frame rv">
+    <div class="ribbon"><span>O jogo</span></div>
+    <h2>Suba a Torre. Não caia.</h2>
+    <p class="sub">Aventura online em estilo anime, com combate de ação e morte permanente.</p>
+    <div class="cards">
+      <div class="card"><div class="th"><img src="site/img/criador_rosto.webp" alt="" loading="lazy"><span class="tag">NOVO</span></div><div class="tx"><h3>Crie seu herói</h3><p>36 penteados, 67 trajes, cor livre para cabelo, olhos, pele e roupa.</p></div></div>
+      <div class="card"><div class="th"><img src="site/img/magias.webp" alt="" loading="lazy"><span class="tag b">COMBATE</span></div><div class="tx"><h3>Ação sem pausa</h3><p>9 armas, combos, magias elementais e chefes com mecânicas próprias.</p></div></div>
+      <div class="card"><div class="th"><img src="site/img/lago.webp" alt="" loading="lazy"><span class="tag g">MUNDO</span></div><div class="tx"><h3>30 andares</h3><p>Campos, lagos, neve, pântanos e lava. Escale, plane e explore.</p></div></div>
+      <div class="card"><div class="th"><img src="site/img/covil.webp" alt="" loading="lazy"><span class="tag">HARDCORE</span></div><div class="tx"><h3>Uma vida só</h3><p>Morreu, vai para o memorial. Jogue em grupo para sobreviver.</p></div></div>
     </div>
   </div>
 </section>
 
-<section id="baixar">
-  <div class="wrap">
-    <div class="dl reveal">
-      <div class="eyebrow">Beta aberto</div>
-      <h2>Baixe e jogue grátis</h2>
-      <p class="lead" style="margin:0 auto">Baixe o launcher uma vez. Ele instala o jogo e, a cada versão nova, baixa sozinho só o que mudou.</p>
-      <div class="steps">
-        <div class="step"><b>1</b><p>Baixe o <b>Launcher</b> (30 MB) e extraia a pasta onde quiser.</p></div>
-        <div class="step"><b>2</b><p>Abra <b>Launcher.exe</b>. Na primeira vez ele baixa o jogo (~440 MB).</p></div>
-        <div class="step"><b>3</b><p>Clique em <b>JOGAR</b>. Nas próximas vezes ele já se atualiza sozinho.</p></div>
-      </div>
-      <a class="btn btn-gold" href="baixar/VentosDeLumen-Launcher.zip">⬇ Baixar Launcher para Windows</a>
-      <div class="req"><span>Versão atual: <b id="ver">—</b></span><span>Windows 10/11 64-bit</span><span>Placa com Vulkan (modo leve automático se não tiver)</span><span>~1 GB livre</span></div>
-      <p class="meta" style="margin-top:16px">Sem tempo para instalar? <a href="jogar/" style="color:var(--sky)">Jogue a demo no navegador</a> (andares 1 a 3, offline).</p>
+<section class="sec" id="galeria">
+  <div class="frame rv">
+    <div class="ribbon"><span id="t1">Paisagens</span><span class="off" id="t2">Personagem</span></div>
+    <h2 style="margin-top:10px">Galeria</h2>
+    <p class="sub">Imagens reais do jogo</p>
+    <div class="car">
+      <button class="arr l" id="pv" aria-label="Anterior">‹</button>
+      <div class="vw" id="vw"></div>
+      <button class="arr r" id="nx" aria-label="Próxima">›</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section class="sec" id="baixar">
+  <div class="frame rv">
+    <div class="ribbon"><span>Baixar</span></div>
+    <h2>Comece em 3 passos</h2>
+    <p class="sub">Grátis · Windows 10/11 · o launcher atualiza o jogo sozinho</p>
+    <div class="steps">
+      <div class="step"><b>1</b>Baixe o Launcher (30 MB) e extraia a pasta.</div>
+      <div class="step"><b>2</b>Abra o Launcher.exe — ele baixa o jogo (~440 MB).</div>
+      <div class="step"><b>3</b>Clique em JOGAR. Atualizações chegam sozinhas!</div>
+    </div>
+    <div class="center">
+      <a class="btn" href="baixar/VentosDeLumen-Launcher.zip">⬇ Baixar Launcher para Windows</a>
+      <p class="req">Placa com Vulkan recomendada (modo leve automático) · ~1 GB livre · <a href="jogar/" style="color:#3a6ad0">ou jogue a demo no navegador</a></p>
     </div>
   </div>
 </section>
 
-<section id="faq">
-  <div class="wrap" style="max-width:820px">
-    <div class="eyebrow">Dúvidas</div>
-    <h2>Perguntas frequentes</h2>
-    <details><summary>O jogo é grátis?</summary><p>Sim. O beta é gratuito.</p></details>
-    <details><summary>O Windows disse "O Windows protegeu o computador". É seguro?</summary><p>O jogo ainda não tem assinatura digital paga. Clique em "Mais informações" e depois em "Executar assim mesmo".</p></details>
-    <details><summary>Como atualizo o jogo?</summary><p>É só abrir o Launcher. Ele confere a versão e baixa só os arquivos que mudaram, com verificação de integridade.</p></details>
-    <details><summary>Se eu morrer, perco tudo?</summary><p>O personagem é apagado e entra no memorial — esse é o espírito hardcore. O Cristal da Segunda Chance te salva uma vez, e se a sua conexão travar antes da morte o jogo te protege.</p></details>
-    <details><summary>Posso jogar sozinho?</summary><p>Sim, mas a Torre é feita para grupos: XP compartilhada, chefes mais fáceis e muito mais divertido.</p></details>
+<section class="sec" id="faq">
+  <div class="frame rv" style="max-width:820px">
+    <div class="ribbon"><span>Ajuda</span></div>
+    <h2>Perguntas frequentes</h2><br>
+    <details><summary>É grátis?</summary><p>Sim, o beta é gratuito.</p></details>
+    <details><summary>O Windows disse "O Windows protegeu o computador"</summary><p>O jogo ainda não tem assinatura digital. Clique em "Mais informações" e depois em "Executar assim mesmo".</p></details>
+    <details><summary>Como atualizo?</summary><p>Só abra o Launcher. Ele baixa o que mudou e confere cada arquivo.</p></details>
+    <details><summary>Se eu morrer, perco tudo?</summary><p>O personagem vai para o memorial. O Cristal da Segunda Chance te salva uma vez, e se a conexão travar antes da morte o jogo te protege.</p></details>
   </div>
+  <div class="city"><svg viewBox="0 0 1440 260" preserveAspectRatio="none"><path fill="#2a1a40" d="M0 260V170h40v-40h30v40h20V110l20-24 20 24v60h40v-70h50v70h30V90h16V60h12v30h16v80h40v-50l30-30 30 30v50h50V100h60v70h30v-90l26-30 26 30v90h40v-60h40v60h50V60h20V30h10v30h20v110h40v-80h60v80h30v-50h40v50h40V80l30-40 30 40v90h40v-60h50v60h40V120h40v50h40v90z"/><g fill="#ffd27a" opacity=".85"><rect x="232" y="120" width="6" height="8"/><rect x="512" y="110" width="6" height="8"/><rect x="760" y="80" width="6" height="8"/><rect x="1040" y="100" width="6" height="8"/><rect x="1180" y="140" width="6" height="8"/><rect x="128" y="130" width="6" height="8"/><rect x="890" y="130" width="6" height="8"/></g></svg></div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <div><span class="logo">VENTOS DE LUMEN</span><br>Beta · feito com Godot Engine</div>
-    <div>Créditos de assets e licenças dentro do jogo.</div>
-  </div>
-</footer>
-
-<div class="lb" id="lb"><img alt=""></div>
+<footer><b>VENTOS DE LUMEN</b>Beta · feito com Godot Engine · créditos e licenças dentro do jogo</footer>
+<a class="selo" href="#baixar">JOGAR<br>AGORA</a>
 
 <script>
-const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('cimg').src=b.dataset.i});
-const lb=document.getElementById('lb');
-document.querySelectorAll('.gal a').forEach(a=>a.onclick=e=>{e.preventDefault();lb.querySelector('img').src=a.href;lb.style.display='flex'});
-lb.onclick=()=>lb.style.display='none';
-fetch('dl/latest.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('ver').textContent=j.versao;document.getElementById('ver-top').textContent=j.versao}).catch(()=>{});
+const cv=document.getElementById('clouds'),cx=cv.getContext('2d');let W,H,cl=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<26;i++){const d=Math.random();cl.push({x:Math.random()*1.4-.2,y:.35+Math.random()*.7,s:40+d*110,d,v:.00004+d*.00012})}
+cl.sort((a,b)=>a.d-b.d);
+function puff(x,y,s,a){const g=cx.createRadialGradient(x,y-s*.3,s*.1,x,y,s);g.addColorStop(0,`rgba(255,250,245,${a})`);g.addColorStop(.6,`rgba(255,215,215,${a*.8})`);g.addColorStop(1,'rgba(255,190,200,0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,s,0,7);cx.fill()}
+let sy=0;addEventListener('scroll',()=>{sy=scrollY;const k=Math.min(1,sy/Math.max(1,document.body.scrollHeight-innerHeight));document.getElementById('night').style.opacity=Math.max(0,(k-.45)*1.6)});
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function fr(){cx.clearRect(0,0,W,H);for(const c of cl){if(!rm)c.x+=c.v;if(c.x>1.25)c.x=-.25;const x=c.x*W,y=c.y*H-sy*(.05+c.d*.25),s=c.s,a=.5+c.d*.4;puff(x,y,s,a);puff(x+s*.8,y+s*.1,s*.75,a);puff(x-s*.8,y+s*.15,s*.7,a);puff(x+s*.2,y-s*.35,s*.65,a)}requestAnimationFrame(fr)}fr();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const G={1:[["ponte","Andar 1 — Campos de Lumen"],["cascata","A casa da cachoeira"],["lago","Lago Espelho"],["covil","Covil dos monstros"],["campo","Exploração"]],2:[["criador_rosto","Criador — cabelo"],["criador_roupa","Criador — roupa"],["criador_cores","Criador — cores"],["cabelos","36 penteados"],["magias","Magias"]]};
+let gi=1,ci=0;const vw=document.getElementById('vw'),dots=document.getElementById('dots');
+function load(n){gi=n;vw.innerHTML='';dots.innerHTML='';G[n].forEach((g,i)=>{const im=new Image();im.src='site/img/'+g[0]+'.webp';im.alt=g[1];vw.appendChild(im);const d=document.createElement('i');d.onclick=()=>show(i);dots.appendChild(d)});const c=document.createElement('div');c.className='cap';vw.appendChild(c);show(0);
+ document.getElementById('t1').className=n==1?'':'off';document.getElementById('t2').className=n==2?'':'off'}
+function show(i){const L=G[gi].length;ci=(i+L)%L;[...vw.querySelectorAll('img')].forEach((im,j)=>im.classList.toggle('on',j==ci));[...dots.children].forEach((d,j)=>d.classList.toggle('on',j==ci));vw.querySelector('.cap').textContent=G[gi][ci][1]}
+document.getElementById('pv').onclick=()=>show(ci-1);document.getElementById('nx').onclick=()=>show(ci+1);
+document.getElementById('t1').onclick=()=>load(1);document.getElementById('t2').onclick=()=>load(2);load(1);
+setInterval(()=>{if(!document.hidden)show(ci+1)},5000);
+fetch('dl/latest.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('ver').textContent=j.versao;
+ const n=String(j.notas||'').split(/[.\n]+/).map(s=>s.trim()).filter(Boolean);if(n.length){const ul=document.getElementById('notas');ul.innerHTML='';n.slice(0,6).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)})}}).catch(()=>{});
 </script>
 </body>
 </html>
