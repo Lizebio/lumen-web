@@ -1,6 +1,6 @@
 {
- "versao": "0.9.2",
- "notas": "Trajes com nomes únicos e 4 lendários (só de chefes). Coleção de trajes no menu. Corantes para tingir a roupa. Acessórios: orelhas, auréola, chifres, coroa, laço e asas. Modo foto com poses e expressões. Parcerias com +15% de XP. Recompensa diária de chefe. Servidor mais seguro, com backup externo e relatório de travamentos. Até 150 jogadores por servidor.",
+ "versao": "0.9.3",
+ "notas": "Execuções em inimigos com a guarda quebrada (E). Golpes imbloqueáveis com aviso vermelho e Contra-ataque Mortal. Inimigos que defendem, recuam e flanqueiam. Fúria do bando. Corpos arremessados pelo golpe final. Reações elementais: Derreter, Sobrecarga e Condução. Gancho (G). Emboscadas. Vibração do controle.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,20 +24,20 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "6b9c8c5effb1a2028aeeff48fc1ba720f896b6a7deffdceae86844dc055313aa",
-   "tamanho": 437919264,
+   "sha256": "9a88ecfd8627cdeb5c78d4a2443f5dcb8ec51ee0d9791105911c26ab33eb043a",
+   "tamanho": 437940864,
    "pedacos": [
     [
-     "386f316f0188357793faa1ece7e332070ceb32b0806333438b1398a62f43ba56",
-     743104
+     "e935b3ae7ccfb66f806c3f8cd5c428f6a197898820468d53ab027397924a462f",
+     743168
     ],
     [
      "704cc8d7961ed1cfa8c91cf37d39bc9e670adbc857193857ce50bbb536989814",
      1888
     ],
     [
-     "84fb6c7ae606d446b57220c1a0df1cfedd006268e2ed2b1877b841c7b913aa45",
-     185824
+     "b0c3ac54473777633193bff53bd078b33ba16bc09b253191ab7f914bb823c9ec",
+     185920
     ],
     [
      "4237197e7230862f0418f85811197bf6e30f1f472fd3b68c9b6816a6a2edd284",
@@ -1472,20 +1472,20 @@
      1152
     ],
     [
-     "b98646831c71e88c4e37291b70831ee0b1e213d99813f35930af453f38c1fdfb",
-     169728
+     "04e16bd839e98fa6c3af7e3317d4d60d4bcc829bb23bfc161fa16a72879fe11e",
+     184416
     ],
     [
-     "307c4f37e21eff6d7fd8d089f169adbe97e7d6cbb2809737d38f7531b86809a9",
-     642720
+     "c89050d76d0565b82cb2e7784caa2bf710bb3ee0b714865c2933321a59ec2228",
+     644704
     ],
     [
-     "33b3905e9105dfbca262973163601adcd82f06dd9923d4cb4d62054253743124",
-     382016
+     "c0dd0edfe04b2f9be9d2b12aac5fe1233478a97affb80de2940ff3fb4b462e20",
+     383680
     ],
     [
-     "0087895302e937757034bc63be903118ec92d6a43a85c2100f245044dada5fc1",
-     189632
+     "63c88869e4c4d8c66682a10b3dede1f1c84417de77bf6473df4de7f698f8c1fe",
+     192448
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1500,8 +1500,8 @@
      25056
     ],
     [
-     "b1ac9cbc9d14c09be8c1d68eb4ef132078387a8e41675b97d38bb6628054a190",
-     474496
+     "de2333ddc463c0dc4e06d5410a926c26cf838fa97949d4aceeeb6c503cedda6f",
+     474784
     ],
     [
      "05cb0ab5129c4394b03fc1e577dc65cb59f374a23e98b2c81cb3e861b53a31c3",
