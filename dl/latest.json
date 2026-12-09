@@ -1,6 +1,6 @@
 {
- "versao": "0.9.1",
- "notas": "Roupas viraram itens com raridade e bônus. Chefes sempre deixam um traje raro. Criador de personagem novo: zoom no rosto, cor livre, cor da roupa e desfazer. Cabelos corrigidos. Proteção contra morte por lag. Missões em inglês e espanhol. Launcher agora baixa só o que mudou.",
+ "versao": "0.9.2",
+ "notas": "Trajes com nomes únicos e 4 lendários (só de chefes). Coleção de trajes no menu. Corantes para tingir a roupa. Acessórios: orelhas, auréola, chifres, coroa, laço e asas. Modo foto com poses e expressões. Parcerias com +15% de XP. Recompensa diária de chefe. Servidor mais seguro, com backup externo e relatório de travamentos. Até 150 jogadores por servidor.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "195e1ab62e7aee97a91a73f3428c557c5fb4a813d0d5b56783104a4cb61516a3",
-   "tamanho": 437894112,
+   "sha256": "6b9c8c5effb1a2028aeeff48fc1ba720f896b6a7deffdceae86844dc055313aa",
+   "tamanho": 437919264,
    "pedacos": [
     [
-     "5e6bd9ad314861f7f95f9d44bfeaaff46fea54ddedf4a2f4c50194a5578155f2",
+     "386f316f0188357793faa1ece7e332070ceb32b0806333438b1398a62f43ba56",
      743104
     ],
     [
@@ -1476,16 +1476,16 @@
      169728
     ],
     [
-     "84a51ce5e15b15bca6964e7a01a23fe64fd6a20367412e57f3681219ca4aed2d",
-     637152
+     "307c4f37e21eff6d7fd8d089f169adbe97e7d6cbb2809737d38f7531b86809a9",
+     642720
     ],
     [
-     "d1f77d894bc30e1b480fff61c132bfb775366dbfd666ae09079d449161038649",
-     372704
+     "33b3905e9105dfbca262973163601adcd82f06dd9923d4cb4d62054253743124",
+     382016
     ],
     [
-     "9295b774050a52f6d46fa7600239653b48d8ea3b42669085e8a80231ccd21dbc",
-     183424
+     "0087895302e937757034bc63be903118ec92d6a43a85c2100f245044dada5fc1",
+     189632
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1500,12 +1500,12 @@
      25056
     ],
     [
-     "78eb10e68662f3868c2246eb709a5d5beb1ee4f3dff3c6ac7398fcfe37448e9a",
-     470624
+     "b1ac9cbc9d14c09be8c1d68eb4ef132078387a8e41675b97d38bb6628054a190",
+     474496
     ],
     [
-     "c870a3352391594eb797cfd0b93d95532d8cd85d4c443e761779d6eb6dc07164",
-     260736
+     "05cb0ab5129c4394b03fc1e577dc65cb59f374a23e98b2c81cb3e861b53a31c3",
+     260928
     ]
    ]
   },
