@@ -1,199 +1,265 @@
 <!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>Ventos de Lumen</title>
-		<style>
-html, body, #canvas {
-	margin: 0;
-	padding: 0;
-	border: 0;
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventos de Lumen — MMO hardcore numa torre de 30 andares</title>
+<meta name="description" content="Ventos de Lumen: MMO online hardcore em estilo anime. Suba 30 andares, enfrente chefes, crie seu personagem e sobreviva — a morte é permanente.">
+<meta property="og:title" content="Ventos de Lumen">
+<meta property="og:description" content="MMO hardcore em estilo anime. 30 andares. Uma vida.">
+<meta property="og:image" content="https://lizebio.github.io/lumen-web/site/img/ponte.webp">
+<link rel="icon" href="jogar/index.icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--bg2:#111a30;--ink:#e9edf7;--dim:#9aa8c8;--gold:#f0d08a;--gold2:#c99a3e;--sky:#7cc4ff;--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:.3s}
+nav.solid{background:rgba(11,16,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:Cinzel,serif;font-weight:800;letter-spacing:.08em;color:var(--gold);font-size:18px}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:14px;color:var(--dim)}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font-weight:800;letter-spacing:.02em;transition:.2s;border:1px solid transparent}
+.btn-gold{background:linear-gradient(180deg,#f6dc9c,#c99a3e);color:#2a1a04;box-shadow:0 10px 30px rgba(240,208,138,.25)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(240,208,138,.4)}
+.btn-ghost{border-color:rgba(255,255,255,.25);color:var(--ink);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-sm{padding:9px 16px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,16,32,.85),rgba(11,16,32,.35) 55%,rgba(11,16,32,.05)),linear-gradient(180deg,rgba(11,16,32,.1) 60%,var(--bg))}
+.hero .wrap{position:relative;z-index:2}
+.kicker{color:var(--sky);font-weight:800;letter-spacing:.25em;font-size:13px;text-transform:uppercase}
+h1{font-family:Cinzel,serif;font-weight:800;font-size:clamp(44px,8vw,96px);line-height:1;margin:14px 0 18px;background:linear-gradient(180deg,#fff6dc,#f0d08a 55%,#c99a3e);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px rgba(240,208,138,.15)}
+.tag{font-size:clamp(18px,2.2vw,22px);color:#d6ddef;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.meta{margin-top:18px;color:var(--dim);font-size:13px}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;color:var(--dim);font-size:12px;letter-spacing:.2em;animation:b 2s infinite}
+@keyframes b{50%{transform:translate(-50%,6px)}}
+/* sections */
+section{padding:110px 0}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+h2{font-family:Cinzel,serif;font-size:clamp(30px,4vw,46px);margin:10px 0 16px;line-height:1.15}
+.lead{color:var(--dim);font-size:18px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-60px;position:relative;z-index:3}
+.stat{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;backdrop-filter:blur(6px)}
+.stat b{display:block;font-family:Cinzel,serif;font-size:36px;color:var(--gold)}
+.stat span{color:var(--dim);font-size:14px}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.split.rev{grid-template-columns:1fr 1.05fr}
+.split.rev .media{order:2}
+.media{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.media:hover img{transform:scale(1.03)}
+ul.ticks{list-style:none;margin-top:22px;display:grid;gap:12px}
+ul.ticks li{padding-left:30px;position:relative;color:#d6ddef}
+ul.ticks li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:14px;top:2px}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.feat{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
+.feat:hover{transform:translateY(-4px);border-color:rgba(240,208,138,.35)}
+.feat .ic{font-size:28px}
+.feat h3{font-size:19px;margin:10px 0 6px}
+.feat p{color:var(--dim);font-size:15px}
+.band{background:linear-gradient(180deg,var(--bg),#0f1830 40%,var(--bg))}
+/* creator tabs */
+.tabs{display:flex;gap:8px;margin:26px 0 18px}
+.tabs button{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--dim);padding:9px 16px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
+.tabs button.on{background:rgba(240,208,138,.15);border-color:var(--gold2);color:var(--gold)}
+.creator-img{aspect-ratio:16/9}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:180px;gap:14px;margin-top:40px}
+.gal a{border-radius:14px;overflow:hidden;border:1px solid var(--line);position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gal a:hover img{transform:scale(1.06)}
+.gal a span{position:absolute;left:12px;bottom:10px;font-weight:800;font-size:13px;text-shadow:0 2px 8px #000}
+.g1{grid-column:span 4;grid-row:span 2}.g2{grid-column:span 2;grid-row:span 1}.g3{grid-column:span 2}.g4{grid-column:span 3;grid-row:span 2}.g5{grid-column:span 3;grid-row:span 2}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}
+.lb img{max-width:92vw;max-height:88vh;border-radius:10px}
+/* download */
+.dl{background:radial-gradient(ellipse at 50% 0%,rgba(124,196,255,.15),transparent 60%),var(--bg2);border:1px solid var(--line);border-radius:24px;padding:56px;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0;text-align:left}
+.step{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:20px}
+.step>b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#2a1a04;font-weight:900;margin-bottom:8px}
+.step p{color:var(--dim);font-size:15px}
+.req{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;color:var(--dim);font-size:14px;margin-top:22px}
+#ver{color:var(--gold)}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none}
+summary::after{content:"+";float:right;color:var(--gold)}
+details[open] summary::after{content:"–"}
+details p{color:var(--dim);margin-top:10px}
+footer{padding:50px 0;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:900px){
+ nav ul{display:none}.stats{grid-template-columns:repeat(2,1fr)}.split,.split.rev{grid-template-columns:1fr;gap:30px}.split.rev .media{order:0}
+ .feats,.steps{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}.gal a{grid-column:span 1!important;grid-row:span 1!important}
+ .dl{padding:32px 20px}section{padding:80px 0}
 }
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
 
-body {
-	color: white;
-	background-color: black;
-	overflow: hidden;
-	touch-action: none;
-}
+<nav id="nav">
+  <a class="logo" href="#">VENTOS DE LUMEN</a>
+  <ul><li><a href="#mundo">O mundo</a></li><li><a href="#criador">Personagem</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#baixar">Baixar</a></li><li><a href="#faq">Dúvidas</a></li></ul>
+  <a class="btn btn-gold btn-sm" href="#baixar">Baixar grátis</a>
+</nav>
 
-#canvas {
-	display: block;
-}
+<header class="hero">
+  <img class="poster" src="site/img/cascata.webp" alt="">
+  <div class="wrap">
+    <div class="kicker">MMO online · estilo anime · hardcore</div>
+    <h1>Ventos de Lumen</h1>
+    <p class="tag">Uma torre de 30 andares. Milhares de monstros. <b>Uma única vida.</b> Suba com seus amigos — ou caia para sempre.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="baixar/VentosDeLumen-Launcher.zip">⬇ Baixar para Windows</a>
+      <a class="btn btn-ghost" href="jogar/">▶ Jogar demo no navegador</a>
+    </div>
+    <div class="meta">Grátis · Beta <span id="ver-top">0.9</span> · Windows 10/11 · atualização automática pelo launcher</div>
+  </div>
+  <div class="scroll">ROLE ↓</div>
+</header>
 
-#canvas:focus {
-	outline: none;
-}
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b>30</b><span>andares com chefe próprio</span></div>
+    <div class="stat"><b>67</b><span>trajes para coletar</span></div>
+    <div class="stat"><b>36</b><span>penteados</span></div>
+    <div class="stat"><b>1</b><span>vida por personagem</span></div>
+  </div>
+</div>
 
-#status, #status-splash, #status-progress {
-	position: absolute;
-	left: 0;
-	right: 0;
-}
+<section id="mundo">
+  <div class="wrap split">
+    <div class="media reveal"><img src="site/img/lago.webp" alt="Lago Espelho" loading="lazy"></div>
+    <div class="reveal">
+      <div class="eyebrow">O mundo</div>
+      <h2>Cada andar é um mundo novo</h2>
+      <p class="lead">Campos dourados, lagos espelhados, serras nevadas, pântanos de brumas e cavernas de lava. Explore, escale, plane com o vento e descubra segredos escondidos em cada canto da Torre.</p>
+      <ul class="ticks">
+        <li>Escalada livre, planador, nado e montarias</li>
+        <li>Clima e ciclo de dia e noite que mudam o mundo</li>
+        <li>Mapas que se revelam conforme você explora</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-#status, #status-splash {
-	top: 0;
-	bottom: 0;
-}
+<section class="band">
+  <div class="wrap split rev">
+    <div class="media reveal"><video autoplay muted loop playsinline poster="site/img/combate.jpg" style="width:100%;display:block"><source src="site/img/combate.mp4" type="video/mp4"></video></div>
+    <div class="reveal">
+      <div class="eyebrow">Combate</div>
+      <h2>Ação rápida, sem pausa</h2>
+      <p class="lead">Combate em tempo real com esquiva, defesa, combos e habilidades de arma. Cada chefe tem uma mecânica própria — aprenda os padrões ou caia tentando.</p>
+      <ul class="ticks">
+        <li>9 tipos de arma: espada, katana, rapieira, lança, foice, arco e mais</li>
+        <li>Forja de Combos: monte sua própria sequência de golpes</li>
+        <li>Classes com kits prontos e magias elementais</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="feats">
+      <div class="feat reveal"><div class="ic">💀</div><h3>Hardcore de verdade</h3><p>Morreu, acabou. Seu nome vai para o memorial. O Cristal da Segunda Chance é raro — use com sabedoria.</p></div>
+      <div class="feat reveal"><div class="ic">🛡️</div><h3>Proteção contra lag</h3><p>Se sua conexão travar antes da morte, o jogo percebe e te protege. Hardcore justo.</p></div>
+      <div class="feat reveal"><div class="ic">👥</div><h3>Grupos e guildas</h3><p>XP compartilhada, territórios, troca segura entre jogadores, correio e amigos.</p></div>
+      <div class="feat reveal"><div class="ic">⚔️</div><h3>Arena e duelos</h3><p>Arena ranqueada 1x1 e duelos sem morte permanente para provar quem é o melhor.</p></div>
+      <div class="feat reveal"><div class="ic">👗</div><h3>Trajes com poder</h3><p>Roupas são itens com raridade e bônus. Chefes sempre deixam um traje raro.</p></div>
+      <div class="feat reveal"><div class="ic">🎙️</div><h3>Chat de voz</h3><p>Voz por proximidade e no grupo. Ouça quem está perto de você na Torre.</p></div>
+    </div>
+  </div>
+</section>
 
-#status {
-	background-color: #242424;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	visibility: hidden;
-}
+<section id="criador">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="eyebrow">Seu personagem</div>
+      <h2>Crie quem você quiser ser</h2>
+      <p class="lead">Criador no estilo anime com dezenas de penteados e trajes, cor livre para cabelo, olhos, pele e roupa, expressões e prévia em tempo real com animações.</p>
+      <div class="tabs" id="tabs">
+        <button class="on" data-i="site/img/criador_rosto.webp">Cabelo</button>
+        <button data-i="site/img/criador_roupa.webp">Roupa</button>
+        <button data-i="site/img/criador_cores.webp">Cores</button>
+      </div>
+    </div>
+    <div class="media creator-img reveal"><img id="cimg" src="site/img/criador_rosto.webp" alt="Criador de personagem"></div>
+  </div>
+  <div class="wrap"><div class="media reveal" style="margin-top:40px"><img src="site/img/cabelos.webp" alt="Penteados disponíveis" loading="lazy"></div></div>
+</section>
 
-#status-splash {
-	max-height: 100%;
-	max-width: 100%;
-	margin: auto;
-}
+<section id="galeria" class="band">
+  <div class="wrap">
+    <div class="eyebrow">Galeria</div>
+    <h2>Imagens do jogo</h2>
+    <div class="gal">
+      <a class="g1" href="site/img/ponte.webp"><img src="site/img/ponte.webp" alt="" loading="lazy"><span>Andar 1 — Campos de Lumen</span></a>
+      <a class="g2" href="site/img/magias.webp"><img src="site/img/magias.webp" alt="" loading="lazy"><span>Magias</span></a>
+      <a class="g3" href="site/img/covil.webp"><img src="site/img/covil.webp" alt="" loading="lazy"><span>Covil dos monstros</span></a>
+      <a class="g4" href="site/img/lago.webp"><img src="site/img/lago.webp" alt="" loading="lazy"><span>Lago Espelho</span></a>
+      <a class="g5" href="site/img/campo.webp"><img src="site/img/campo.webp" alt="" loading="lazy"><span>Exploração</span></a>
+    </div>
+  </div>
+</section>
 
-#status-progress, #status-notice {
-	display: none;
-}
+<section id="baixar">
+  <div class="wrap">
+    <div class="dl reveal">
+      <div class="eyebrow">Beta aberto</div>
+      <h2>Baixe e jogue grátis</h2>
+      <p class="lead" style="margin:0 auto">Baixe o launcher uma vez. Ele instala o jogo e, a cada versão nova, baixa sozinho só o que mudou.</p>
+      <div class="steps">
+        <div class="step"><b>1</b><p>Baixe o <b>Launcher</b> (30 MB) e extraia a pasta onde quiser.</p></div>
+        <div class="step"><b>2</b><p>Abra <b>Launcher.exe</b>. Na primeira vez ele baixa o jogo (~440 MB).</p></div>
+        <div class="step"><b>3</b><p>Clique em <b>JOGAR</b>. Nas próximas vezes ele já se atualiza sozinho.</p></div>
+      </div>
+      <a class="btn btn-gold" href="baixar/VentosDeLumen-Launcher.zip">⬇ Baixar Launcher para Windows</a>
+      <div class="req"><span>Versão atual: <b id="ver">—</b></span><span>Windows 10/11 64-bit</span><span>Placa com Vulkan (modo leve automático se não tiver)</span><span>~1 GB livre</span></div>
+      <p class="meta" style="margin-top:16px">Sem tempo para instalar? <a href="jogar/" style="color:var(--sky)">Jogue a demo no navegador</a> (andares 1 a 3, offline).</p>
+    </div>
+  </div>
+</section>
 
-#status-progress {
-	bottom: 10%;
-	width: 50%;
-	margin: 0 auto;
-}
+<section id="faq">
+  <div class="wrap" style="max-width:820px">
+    <div class="eyebrow">Dúvidas</div>
+    <h2>Perguntas frequentes</h2>
+    <details><summary>O jogo é grátis?</summary><p>Sim. O beta é gratuito.</p></details>
+    <details><summary>O Windows disse "O Windows protegeu o computador". É seguro?</summary><p>O jogo ainda não tem assinatura digital paga. Clique em "Mais informações" e depois em "Executar assim mesmo".</p></details>
+    <details><summary>Como atualizo o jogo?</summary><p>É só abrir o Launcher. Ele confere a versão e baixa só os arquivos que mudaram, com verificação de integridade.</p></details>
+    <details><summary>Se eu morrer, perco tudo?</summary><p>O personagem é apagado e entra no memorial — esse é o espírito hardcore. O Cristal da Segunda Chance te salva uma vez, e se a sua conexão travar antes da morte o jogo te protege.</p></details>
+    <details><summary>Posso jogar sozinho?</summary><p>Sim, mas a Torre é feita para grupos: XP compartilhada, chefes mais fáceis e muito mais divertido.</p></details>
+  </div>
+</section>
 
-#status-notice {
-	background-color: #5b3943;
-	border-radius: 0.5rem;
-	border: 1px solid #9b3943;
-	color: #e0e0e0;
-	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
-	line-height: 1.3;
-	margin: 0 2rem;
-	overflow: hidden;
-	padding: 1rem;
-	text-align: center;
-	z-index: 1;
-}
-		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
-<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-	</head>
-	<body>
-		<canvas id="canvas">
-			Your browser does not support the canvas tag.
-		</canvas>
+<footer>
+  <div class="wrap">
+    <div><span class="logo">VENTOS DE LUMEN</span><br>Beta · feito com Godot Engine</div>
+    <div>Créditos de assets e licenças dentro do jogo.</div>
+  </div>
+</footer>
 
-		<noscript>
-			Your browser does not support JavaScript.
-		</noscript>
+<div class="lb" id="lb"><img alt=""></div>
 
-		<div id="status">
-			<img id="status-splash" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
-		</div>
-
-		<script src="index.js"></script>
-		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":97176720,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
-const GODOT_THREADS_ENABLED = false;
-const engine = new Engine(GODOT_CONFIG);
-
-(function () {
-	const statusOverlay = document.getElementById('status');
-	const statusProgress = document.getElementById('status-progress');
-	const statusNotice = document.getElementById('status-notice');
-
-	let initializing = true;
-	let statusMode = '';
-
-	function setStatusMode(mode) {
-		if (statusMode === mode || !initializing) {
-			return;
-		}
-		if (mode === 'hidden') {
-			statusOverlay.remove();
-			initializing = false;
-			return;
-		}
-		statusOverlay.style.visibility = 'visible';
-		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
-		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
-		statusMode = mode;
-	}
-
-	function setStatusNotice(text) {
-		while (statusNotice.lastChild) {
-			statusNotice.removeChild(statusNotice.lastChild);
-		}
-		const lines = text.split('\n');
-		lines.forEach((line) => {
-			statusNotice.appendChild(document.createTextNode(line));
-			statusNotice.appendChild(document.createElement('br'));
-		});
-	}
-
-	function displayFailureNotice(err) {
-		console.error(err);
-		if (err instanceof Error) {
-			setStatusNotice(err.message);
-		} else if (typeof err === 'string') {
-			setStatusNotice(err);
-		} else {
-			setStatusNotice('An unknown error occured');
-		}
-		setStatusMode('notice');
-		initializing = false;
-	}
-
-	const missing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
-	});
-
-	if (missing.length !== 0) {
-		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
-			// There's a chance that installing the service worker would fix the issue
-			Promise.race([
-				navigator.serviceWorker.getRegistration().then((registration) => {
-					if (registration != null) {
-						return Promise.reject(new Error('Service worker already exists.'));
-					}
-					return registration;
-				}).then(() => engine.installServiceWorker()),
-				// For some reason, `getRegistration()` can stall
-				new Promise((resolve) => {
-					setTimeout(() => resolve(), 2000);
-				}),
-			]).catch((err) => {
-				console.error('Error while registering service worker:', err);
-			}).then(() => {
-				window.location.reload();
-			});
-		} else {
-			// Display the message as usual
-			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
-		}
-	} else {
-		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
-	}
-}());
-		</script>
-	</body>
+<script>
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('cimg').src=b.dataset.i});
+const lb=document.getElementById('lb');
+document.querySelectorAll('.gal a').forEach(a=>a.onclick=e=>{e.preventDefault();lb.querySelector('img').src=a.href;lb.style.display='flex'});
+lb.onclick=()=>lb.style.display='none';
+fetch('dl/latest.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('ver').textContent=j.versao;document.getElementById('ver-top').textContent=j.versao}).catch(()=>{});
+</script>
+</body>
 </html>
-
