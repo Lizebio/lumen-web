@@ -1,6 +1,6 @@
 {
- "versao": "0.9.3",
- "notas": "Execuções em inimigos com a guarda quebrada (E). Golpes imbloqueáveis com aviso vermelho e Contra-ataque Mortal. Inimigos que defendem, recuam e flanqueiam. Fúria do bando. Corpos arremessados pelo golpe final. Reações elementais: Derreter, Sobrecarga e Condução. Gancho (G). Emboscadas. Vibração do controle.",
+ "versao": "0.9.4",
+ "notas": "Gancho removido. A barra de habilidades voltou para a tecla G.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "9a88ecfd8627cdeb5c78d4a2443f5dcb8ec51ee0d9791105911c26ab33eb043a",
-   "tamanho": 437940864,
+   "sha256": "b2cc154c4e9c78e74484608eca28b034a53187e49b49c1b78f519c7bb5481eb1",
+   "tamanho": 437935552,
    "pedacos": [
     [
-     "e935b3ae7ccfb66f806c3f8cd5c428f6a197898820468d53ab027397924a462f",
+     "59b0ef7db1da483a395c9aeca0e3ae6ded2d52bdf62c2f58e3b3b25fc1770f29",
      743168
     ],
     [
@@ -1472,8 +1472,8 @@
      1152
     ],
     [
-     "04e16bd839e98fa6c3af7e3317d4d60d4bcc829bb23bfc161fa16a72879fe11e",
-     184416
+     "6ddf851691d01b26497efb90ddc8bab7f44cb2c74946983e1034628422e3a09f",
+     180352
     ],
     [
      "c89050d76d0565b82cb2e7784caa2bf710bb3ee0b714865c2933321a59ec2228",
@@ -1484,8 +1484,8 @@
      383680
     ],
     [
-     "63c88869e4c4d8c66682a10b3dede1f1c84417de77bf6473df4de7f698f8c1fe",
-     192448
+     "65a13f1df4ac93815261cad3e3e8e6730d1d097d9e4e5bf8ede30837afa4cdad",
+     191296
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1500,8 +1500,8 @@
      25056
     ],
     [
-     "de2333ddc463c0dc4e06d5410a926c26cf838fa97949d4aceeeb6c503cedda6f",
-     474784
+     "a457fc30c444991f492e9e9fa9ef722eb13c8f66b53bd3c1d82ad367b8fcd780",
+     474688
     ],
     [
      "05cb0ab5129c4394b03fc1e577dc65cb59f374a23e98b2c81cb3e861b53a31c3",
