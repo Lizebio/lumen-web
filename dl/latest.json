@@ -1,6 +1,6 @@
 {
- "versao": "0.9.4",
- "notas": "Gancho removido. A barra de habilidades voltou para a tecla G.",
+ "versao": "0.9.5",
+ "notas": "Ranking de estilo (D a SS) que dá mais XP. Rebater projéteis com defesa ou golpe. Levantar rápido com esquiva logo depois de apanhar. Aviso de Super efetivo e Resistiu nas magias.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "b2cc154c4e9c78e74484608eca28b034a53187e49b49c1b78f519c7bb5481eb1",
-   "tamanho": 437935552,
+   "sha256": "5d2486157a9763eb3f14e20e05de2623fdd3e06b1a9faedd8464916fdac9f9c0",
+   "tamanho": 437942720,
    "pedacos": [
     [
-     "59b0ef7db1da483a395c9aeca0e3ae6ded2d52bdf62c2f58e3b3b25fc1770f29",
+     "42d120ac3b443417e49fa78c31cce95cd329054da8a3e5cc10c79dedf74961cb",
      743168
     ],
     [
@@ -1472,20 +1472,20 @@
      1152
     ],
     [
-     "6ddf851691d01b26497efb90ddc8bab7f44cb2c74946983e1034628422e3a09f",
-     180352
+     "8e98909b1e70e38326e6efcddecf32d774d7bf741d4eb63c67d9f4aa0c9d72cd",
+     185728
     ],
     [
-     "c89050d76d0565b82cb2e7784caa2bf710bb3ee0b714865c2933321a59ec2228",
-     644704
+     "bc8486f10326a01dd7af7f03ac402138873df8ca1693d7406e7bfafbca9b58ed",
+     645600
     ],
     [
      "c0dd0edfe04b2f9be9d2b12aac5fe1233478a97affb80de2940ff3fb4b462e20",
      383680
     ],
     [
-     "65a13f1df4ac93815261cad3e3e8e6730d1d097d9e4e5bf8ede30837afa4cdad",
-     191296
+     "dab7c1509a6c0f18307f54950ef22f6d37ac5d7ff0f84545cc92658f14ad25bb",
+     191968
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1500,8 +1500,8 @@
      25056
     ],
     [
-     "a457fc30c444991f492e9e9fa9ef722eb13c8f66b53bd3c1d82ad367b8fcd780",
-     474688
+     "ffaa917f93b3f61a843d1b127fe2f163f447619e7d5f49e2d0e018ebd0f341d2",
+     474912
     ],
     [
      "05cb0ab5129c4394b03fc1e577dc65cb59f374a23e98b2c81cb3e861b53a31c3",
