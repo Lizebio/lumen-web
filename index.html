@@ -110,7 +110,7 @@ footer b{font-family:"Lilita One";font-weight:400;font-size:22px;color:#ffd880;d
 
 <header class="top">
   <span class="brand">VENTOS DE LUMEN</span>
-  <nav><a href="#novidades">Novidades</a><a href="#jogo">O jogo</a><a href="#galeria">Galeria</a><a href="#baixar">Baixar</a><a href="#faq">Ajuda</a></nav>
+  <nav><a href="#novidades">Novidades</a><a href="#jogo">O jogo</a><a href="#galeria">Galeria</a><a href="#ranking">Ranking</a><a href="#baixar">Baixar</a><a href="#faq">Ajuda</a></nav>
   <span class="sp"></span>
   <a class="pill blue" href="#baixar">⬇ Baixar grátis</a>
 </header>
@@ -178,6 +178,15 @@ footer b{font-family:"Lilita One";font-weight:400;font-size:22px;color:#ffd880;d
   </div>
 </section>
 
+<section class="sec" id="ranking" style="display:none">
+  <div class="frame rv">
+    <div class="ribbon"><span>Ranking</span><span class="off" id="rk2">Memorial</span></div>
+    <h2 style="margin-top:10px" id="rkt">Os mais fortes da Torre</h2>
+    <p class="sub" id="rks"></p>
+    <div id="rkl" style="display:grid;gap:8px;max-width:720px;margin:0 auto"></div>
+  </div>
+</section>
+
 <section class="sec" id="baixar">
   <div class="frame rv">
     <div class="ribbon"><span>Baixar</span></div>
@@ -228,6 +237,16 @@ function show(i){const L=G[gi].length;ci=(i+L)%L;[...vw.querySelectorAll('img')]
 document.getElementById('pv').onclick=()=>show(ci-1);document.getElementById('nx').onclick=()=>show(ci+1);
 document.getElementById('t1').onclick=()=>load(1);document.getElementById('t2').onclick=()=>load(2);load(1);
 setInterval(()=>{if(!document.hidden)show(ci+1)},5000);
+fetch('ranking.json',{cache:'no-store'}).then(r=>r.json()).then(R=>{
+ const box=document.getElementById('rkl'),sec=document.getElementById('ranking');let mode=0;
+ function draw(){box.innerHTML='';const L=mode?R.memorial:R.top;document.getElementById('rkt').textContent=mode?'Memorial dos que caíram':'Os mais fortes da Torre';
+  document.querySelector('#ranking .ribbon span').className=mode?'off':'';document.getElementById('rk2').className=mode?'':'off';
+  (L||[]).forEach((x,i)=>{const d=document.createElement('div');d.className='step';d.style.cssText='display:flex;gap:14px;align-items:center;text-align:left;padding:12px 18px;border-style:solid';
+   const n=document.createElement('b');n.textContent=i+1;n.style.margin='0';const t=document.createElement('span');t.style.flex='1';t.textContent=x.nome+(x.classe?' · '+x.classe:'');
+   const v=document.createElement('span');v.textContent=mode?(x.data||''):'Nível '+x.nivel;d.append(n,t,v);box.appendChild(d)})}
+ document.querySelector('#ranking .ribbon span').onclick=()=>{mode=0;draw()};document.getElementById('rk2').onclick=()=>{mode=1;draw()};
+ document.getElementById('rks').textContent='Andar mais alto aberto: '+R.andar+' · atualizado '+String(R.atualizado).replace('T',' ');
+ if((R.top||[]).length){sec.style.display='';draw();io.observe(sec.querySelector('.rv'))}}).catch(()=>{});
 fetch('dl/latest.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('ver').textContent=j.versao;
  const n=String(j.notas||'').split(/[.\n]+/).map(s=>s.trim()).filter(Boolean);if(n.length){const ul=document.getElementById('notas');ul.innerHTML='';n.slice(0,6).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)})}}).catch(()=>{});
 </script>
