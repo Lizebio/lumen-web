@@ -1,0 +1,42 @@
+{
+ "versao": "0.9.1",
+ "notas": "Trajes do VRoid viraram itens com status. Chefes sempre deixam um traje raro. Criador de personagem novo: zoom no rosto, cor livre, cor da roupa e desfazer. Cabelos corrigidos. Proteção contra morte por lag. Falas das missões em inglês e espanhol.",
+ "arquivos": [
+  {
+   "nome": "VentosDeLumen.exe",
+   "sha256": "66b26ad96df7458ea917b632a73ac7c88bb058db24dbd11a457fd50435ab7b13",
+   "tamanho": 84214784,
+   "url": "https://lizebio.github.io/lumen-web/dl/0.9.1/VentosDeLumen.exe"
+  },
+  {
+   "nome": "VentosDeLumen.pck",
+   "sha256": "195e1ab62e7aee97a91a73f3428c557c5fb4a813d0d5b56783104a4cb61516a3",
+   "tamanho": 437894112,
+   "partes": [
+    "https://lizebio.github.io/lumen-web/dl/0.9.1/VentosDeLumen.pck.p00",
+    "https://lizebio.github.io/lumen-web/dl/0.9.1/VentosDeLumen.pck.p01",
+    "https://lizebio.github.io/lumen-web/dl/0.9.1/VentosDeLumen.pck.p02",
+    "https://lizebio.github.io/lumen-web/dl/0.9.1/VentosDeLumen.pck.p03",
+    "https://lizebio.github.io/lumen-web/dl/0.9.1/VentosDeLumen.pck.p04"
+   ]
+  },
+  {
+   "nome": "godot-jolt_windows-x64.dll",
+   "sha256": "730d0b8d9a7bdd139f06f12414cbe7b473de0eaeefbc0313cbfb0229def92412",
+   "tamanho": 3685984,
+   "url": "https://lizebio.github.io/lumen-web/dl/0.9.1/godot-jolt_windows-x64.dll"
+  },
+  {
+   "nome": "libeffekseer.x86_64.dll",
+   "sha256": "f477227339ff92375139c2e72486a8d39de4d724f3d9a0f508be10a44f1cb9e5",
+   "tamanho": 1389568,
+   "url": "https://lizebio.github.io/lumen-web/dl/0.9.1/libeffekseer.x86_64.dll"
+  },
+  {
+   "nome": "libterrain.windows.release.x86_64.dll",
+   "sha256": "6532ec670f1779fb683702c10e95590f06b16dc0323c8f21299555568711e634",
+   "tamanho": 3420160,
+   "url": "https://lizebio.github.io/lumen-web/dl/0.9.1/libterrain.windows.release.x86_64.dll"
+  }
+ ]
+}
