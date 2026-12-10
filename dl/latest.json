@@ -1,6 +1,6 @@
 {
- "versao": "0.9.8",
- "notas": "Correções: chão quadriculado após a Sala de Testes, NPCs sem pose em T, casas não somem mais (a câmera encosta na parede), sem giro de câmera ao entrar, escalada animada, arco na mão com animação própria, flechas vão para a mira, magias alinhadas, arma da classe na criação, novos jeitos de andar por arma e 38 novos gestos (U).",
+ "versao": "0.9.9",
+ "notas": "Correção: manchas quadriculadas na iluminação (gráficos Ultra).",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "5156743f3ae70e1a86cb53d66963aa7ccbc6aa9546f1c66f4a030fd9411ce26e",
-   "tamanho": 483263520,
+   "sha256": "4cfbd0aea872b94273152089627b9819fa782969971b1c2384726009b8ee6f9d",
+   "tamanho": 483263616,
    "pedacos": [
     [
-     "008ccdbf2db7ce5aa8ccbcfb19ab489fe86f52e7fdce6b78a8c7f89ae1b66b0c",
+     "6b257d20791054d6a80052ebb7c6ead1b96ab25331864407e8a9989fa5066dd1",
      779488
     ],
     [
@@ -1552,8 +1552,8 @@
      25056
     ],
     [
-     "ee8c7fe04126e4a99212d91337d07d86a1517f50067604ef2a468e3b6791c6f0",
-     482400
+     "56f6b8c1a6425bd2218ebd7c29d197f440a884872117fc0bdd8dea5190f878c8",
+     482496
     ],
     [
      "53ae36dc837fdf3ee1b0c8f2cfc285cc6d3fd32f701eeb8ceea9ec6107e3f69c",
