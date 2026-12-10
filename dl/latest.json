@@ -1,6 +1,6 @@
 {
- "versao": "0.10.0",
- "notas": "Novo: Editor do Jogo (Shift+F12 ou menu Studio). Edite itens, equipamentos, forja, monstros, drops, dano, golpes, magias, classes, talentos, missões, história, NPCs, andares e mais, sem código. Salvar, exportar para o servidor e enviar para todos (ADM).",
+ "versao": "0.10.1",
+ "notas": "Revisão geral: Editor do Jogo com busca global, desfazer (Ctrl+Z), salvar (Ctrl+S), ver mudanças, importar, restaurar entrada, cópias de segurança, testar item e monstro, listas de escolha e dicas nos campos. Gestos: Shift+U volta e mostra a posição. Opções: versão instalada e atalhos de pastas. NPCs não respiram mais em sincronia. Correções de erros no registro e aviso quando o terreno avançado é desligado. Novas dicas e traduções.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "fa932865533b180b8a5a1b2f0c9a56e1ea82fee17daea7cf8e90d9b71d684743",
-   "tamanho": 483292960,
+   "sha256": "ec15a42f8dd730a18a6ed64bd07a1c9036d93549daf378c7971975e23eed7dce",
+   "tamanho": 483310400,
    "pedacos": [
     [
-     "24f2e851496f04d7df2ebff59db4e9c36fe57f4b9a9ea70b5245ed16951e6512",
+     "469675c144f05aae28ddd7d7dc8fd2115bb82ab84c924ac319869bcfc426c013",
      779648
     ],
     [
@@ -1524,20 +1524,20 @@
      1152
     ],
     [
-     "ee74057c0ab7b4dba49051655ce98be92ee0fec9ec93f24f06611500c66438fc",
-     192992
+     "cd8899f628eb07da8a37cb4c0f6b92fa81296fa225eae249d72b29330f9e4d07",
+     193408
     ],
     [
-     "b469a56469ac40b80ace1ed675dafb681df00586938ec42c8d4e3de1531385cb",
-     657728
+     "c5ec1c282e69719afe31d19eaf34dabdfb1fe6af8c535ef31f18b46e3a0afff4",
+     663680
     ],
     [
      "8e709cf5f024682541b7a8a44234bf5758f3b2dd5ac99caa41f63aa5438c1151",
      390688
     ],
     [
-     "3e568853d736d65d93a5c18b5dce004df6e747ca8840e999cc34642d0a93b5fb",
-     197312
+     "c58794dff71c293d0ab9abdd0c18a151296719f3bfe524a3022d01b2e3df0fbc",
+     197472
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1552,12 +1552,12 @@
      25056
     ],
     [
-     "7e048919e8ce2dd7c2dcd5c2bce33edbe42635c78f14bdd8654ffbac75864b41",
-     498272
+     "bad2003d6fad2a99b4438b8f96aa19c1cb41e411dc1111185cbbca5b9b9ebea8",
+     509056
     ],
     [
-     "337ccb8dede5868ab7c8730bb0e4f54543ff0960df21c785b56356c75504aa14",
-     260832
+     "421ef4d339fe399bffb0875288f3031423c0b3d028a9182b98bcae35e2f3a7bf",
+     260960
     ]
    ]
   },
