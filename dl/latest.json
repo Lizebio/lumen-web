@@ -1,6 +1,6 @@
 {
- "versao": "0.10.4",
- "notas": "Correção: a classe escolhida na criação (ex.: Arqueiro) agora é aplicada no modo offline — arma, arco, flechas e postura certos. Personagens já criados recebem o kit da classe ao entrar.",
+ "versao": "0.10.5",
+ "notas": "Classe escolhida agora vem certa em personagem novo; arco alinhado com a mira; novo editor visual de posição dos itens (Shift+F10)",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
