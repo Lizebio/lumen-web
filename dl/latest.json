@@ -1,6 +1,6 @@
 {
- "versao": "0.10.2",
- "notas": "Correções: kit da classe (arco etc.) no personagem novo offline; arco centrado na mão com a mão fechada no cabo; mira mais centralizada; sem quadriculado nas luzes (neblina volumétrica); sons sintetizados de golpe e monstro removidos; começo no Campo do Despertar, calmo e só com gosmas; combo misturado removido (Espada, Arco, Magia); Esc ou Shift+Tab solta o alvo. Movimento com mais peso e inércia; números de golpe menores; sem aviso de Executar e sem impulso no ar; mochila nova estilo painel de personagem (arrastar para equipar, clique direito para ações, detalhes ao passar o mouse).",
+ "versao": "0.10.3",
+ "notas": "Animações e armas: andar com arco/magia volta ao passo normal (sem pose travada); arco só vai para a mão em combate ou mirando, inclinado ao carregar e em pé ao mirar; postura de combate correta para lança, foice e demais armas (antes todas usavam a pose de espadão); magia com o gesto original. Partículas sem quadrados. Criação com 4 classes (Guerreiro, Berserker, Arqueiro, Mago) com o desenho da arma; a mochila mostra a classe escolhida.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "f96215a9ba8a469e9b3980e30adb48973b011c6ec4d1b43354eb5650fcc6563e",
-   "tamanho": 483321504,
+   "sha256": "75b15820dba761da495c57580192de22a28c48f60ad85a882d19e0ee1929d46b",
+   "tamanho": 483323040,
    "pedacos": [
     [
-     "72339077e9e2db91179412d844b1c8b86a6d16c13bfbbc901fea2af51c09bebe",
+     "436ebff450944b9d49ca4ad19873df5b3753e1d9802871154e20782faa386c71",
      779648
     ],
     [
@@ -1524,16 +1524,16 @@
      1152
     ],
     [
-     "952f28ecd180506910e2b6d05e28123c366f28d5feb0d71adf5bd8da6bc7d8de",
-     195776
+     "14c2dde7eb4cc14d0c022dbcec10475520e8a400a55d786cb5f64b6637bcb812",
+     195648
     ],
     [
      "c5ec1c282e69719afe31d19eaf34dabdfb1fe6af8c535ef31f18b46e3a0afff4",
      663680
     ],
     [
-     "55c0b5d3ba4b814ed428c5d0007dcf585975921b73e36ff213b9784902fd76aa",
-     391488
+     "2377066449afb9d7ff55ea905f793c7548f0fa8232603b8e2075bb4067b7816f",
+     391680
     ],
     [
      "67f401ee4dc4c24d1c5246f72aa69e7bb40cbe89a32c1e7b7a2993d80ded1831",
@@ -1552,8 +1552,8 @@
      25056
     ],
     [
-     "be8f41f9684830d68df3d76dd1b9fd1c0a464b72f6e55b11aedb163782474bff",
-     516352
+     "5e499f09de19a52ea933d5d41869902d3b673658ab045d27be076c4dd5d8c3e7",
+     517824
     ],
     [
      "fe22b5586c9f57fd5d01c576ffd6a745a170b7ece7a0b7d53c321f84eb5aee15",
