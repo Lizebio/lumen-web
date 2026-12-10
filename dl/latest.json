@@ -1,6 +1,6 @@
 {
- "versao": "0.10.3",
- "notas": "Animações e armas: andar com arco/magia volta ao passo normal (sem pose travada); arco só vai para a mão em combate ou mirando, inclinado ao carregar e em pé ao mirar; postura de combate correta para lança, foice e demais armas (antes todas usavam a pose de espadão); magia com o gesto original. Partículas sem quadrados. Criação com 4 classes (Guerreiro, Berserker, Arqueiro, Mago) com o desenho da arma; a mochila mostra a classe escolhida.",
+ "versao": "0.10.4",
+ "notas": "Correção: a classe escolhida na criação (ex.: Arqueiro) agora é aplicada no modo offline — arma, arco, flechas e postura certos. Personagens já criados recebem o kit da classe ao entrar.",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "75b15820dba761da495c57580192de22a28c48f60ad85a882d19e0ee1929d46b",
-   "tamanho": 483323040,
+   "sha256": "b49eab085c727ef2e3e10d7c36b5eb1629640dfd88ecdce8a8312b60595e4345",
+   "tamanho": 483323456,
    "pedacos": [
     [
-     "436ebff450944b9d49ca4ad19873df5b3753e1d9802871154e20782faa386c71",
+     "24bd349771872c591a78127d73cfdb3bdf6517f2fa206853844490b135853276",
      779648
     ],
     [
@@ -1524,7 +1524,7 @@
      1152
     ],
     [
-     "14c2dde7eb4cc14d0c022dbcec10475520e8a400a55d786cb5f64b6637bcb812",
+     "58af81d4dc419a7901c563c525dc9cbc7537e52d77527a5aa615fde1fcb82386",
      195648
     ],
     [
@@ -1536,8 +1536,8 @@
      391680
     ],
     [
-     "67f401ee4dc4c24d1c5246f72aa69e7bb40cbe89a32c1e7b7a2993d80ded1831",
-     197856
+     "a9c4061770ded093e7357ad021fe26fc7749e0a9c6a0f39c99dd104f901130f5",
+     198272
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
