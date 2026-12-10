@@ -1,6 +1,6 @@
 {
- "versao": "0.9.7",
- "notas": "Personagem único: sem raças, agora com corpo masculino completo (69 roupas) e feminino. Mais de 560 novas animações: espadão, espada e escudo, arco, magia, reações a golpes, mortes e gestos.",
+ "versao": "0.9.8",
+ "notas": "Correções: chão quadriculado após a Sala de Testes, NPCs sem pose em T, casas não somem mais (a câmera encosta na parede), sem giro de câmera ao entrar, escalada animada, arco na mão com animação própria, flechas vão para a mira, magias alinhadas, arma da classe na criação, novos jeitos de andar por arma e 38 novos gestos (U).",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "a1512677365e4d8d3eb3354e499d5aa2d007efedd045b18f70680c4d8659fb63",
-   "tamanho": 483250432,
+   "sha256": "5156743f3ae70e1a86cb53d66963aa7ccbc6aa9546f1c66f4a030fd9411ce26e",
+   "tamanho": 483263520,
    "pedacos": [
     [
-     "4efbff92cb480ff3e91607a6695b4635a493d5516d2bd8e63e03875fcc7944c1",
+     "008ccdbf2db7ce5aa8ccbcfb19ab489fe86f52e7fdce6b78a8c7f89ae1b66b0c",
      779488
     ],
     [
@@ -1524,20 +1524,20 @@
      1152
     ],
     [
-     "3917143b10f1fce8b7b1a3e3db42d22fddc9be49ddde52e46dd8a7a5e6ec3a6e",
-     187392
+     "d265852bf808312e73709fbb7fd7ec39bda3a6e0481f7df6a4c641aedbfdba78",
+     192864
     ],
     [
-     "bc8486f10326a01dd7af7f03ac402138873df8ca1693d7406e7bfafbca9b58ed",
-     645600
+     "82629a901621c0e46bf3d7ceba9708a307f7b49f4dec8bfd7edfdcfe872391da",
+     645632
     ],
     [
-     "23ee5daa3884f124068dc364d33b60b89d06e36e3f9982302a3da406e10a10da",
-     386752
+     "bccbadbf5aa8eca652290fc5950c79851801edb1dade4be5f94b32fea777e242",
+     389792
     ],
     [
-     "23ddd8dc1cf3adf7f39d3c5c5e066df566ae0e654b4f632a4c467dcd620b6f47",
-     193184
+     "11c460f19173042bb769c72a9ed22f36fdf7ba1c659917babb9082f6e17c2916",
+     197312
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1552,12 +1552,12 @@
      25056
     ],
     [
-     "b23a6b0cafa8e6b8bd4971ddf557cea145ea0e823322e565468a3d5c44e8d5c8",
-     481792
+     "ee8c7fe04126e4a99212d91337d07d86a1517f50067604ef2a468e3b6791c6f0",
+     482400
     ],
     [
-     "d312a653d0146c9ad358dc43e80028d9c066d65cfa6e5b3b7db8f3e1a98ff92c",
-     260992
+     "53ae36dc837fdf3ee1b0c8f2cfc285cc6d3fd32f701eeb8ceea9ec6107e3f69c",
+     260800
     ]
    ]
   },
