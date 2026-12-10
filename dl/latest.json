@@ -1,5 +1,5 @@
 {
- "versao": "0.10.5",
+ "versao": "0.10.6",
  "notas": "Classe escolhida agora vem certa em personagem novo; arco alinhado com a mira; novo editor visual de posição dos itens (Shift+F10)",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
@@ -24,20 +24,20 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "b49eab085c727ef2e3e10d7c36b5eb1629640dfd88ecdce8a8312b60595e4345",
-   "tamanho": 483323456,
+   "sha256": "dad3578a3d564e6dad1b195195eaecba85e503da5c385a7f8351468297a60f22",
+   "tamanho": 483338816,
    "pedacos": [
     [
-     "24bd349771872c591a78127d73cfdb3bdf6517f2fa206853844490b135853276",
-     779648
+     "9b1bc165dcb2011612374136f8cfcd77ff899563ffd3c4e2cb31bea52b49aefd",
+     779776
     ],
     [
      "704cc8d7961ed1cfa8c91cf37d39bc9e670adbc857193857ce50bbb536989814",
      1888
     ],
     [
-     "54ae8f9dced104af3705de7fdba1b00c4ee75d0bf2a11b32eda085a9e528ebcc",
-     194624
+     "a303d61e033090a57be46e8b9b50de151a5a2f6f928768b34d075539e3d1e67e",
+     194880
     ],
     [
      "4237197e7230862f0418f85811197bf6e30f1f472fd3b68c9b6816a6a2edd284",
@@ -1524,16 +1524,16 @@
      1152
     ],
     [
-     "58af81d4dc419a7901c563c525dc9cbc7537e52d77527a5aa615fde1fcb82386",
+     "332a901689edad94e22a47dbb2de16576a6a4a3dac3baefd0014a9befa61918a",
      195648
     ],
     [
-     "c5ec1c282e69719afe31d19eaf34dabdfb1fe6af8c535ef31f18b46e3a0afff4",
-     663680
+     "6c83f38addd90b86a40f7a1ccbe8b0af0e1b8885de6e272395aa31e639d9dc71",
+     664064
     ],
     [
-     "2377066449afb9d7ff55ea905f793c7548f0fa8232603b8e2075bb4067b7816f",
-     391680
+     "6e5774f651b4dd91f64a139de48a3653d46bd0eecd2d35b0f716d67a928038b6",
+     394880
     ],
     [
      "a9c4061770ded093e7357ad021fe26fc7749e0a9c6a0f39c99dd104f901130f5",
@@ -1548,12 +1548,16 @@
      5856
     ],
     [
-     "e33f98e2189e7ab6ce648e67bb15f0d5ca5666387ee7fa7afa9d8cb65384087b",
-     25056
+     "d7d44b9797afdef5a8e577962e929eba8b0e07c9b1e74cb9cfb442fcb59a4593",
+     25280
     ],
     [
-     "5e499f09de19a52ea933d5d41869902d3b673658ab045d27be076c4dd5d8c3e7",
-     517824
+     "8db38a8f2b3ef8a2972e98b73c1a4bf3d2bdd577e94f59eab0c9a7411008551b",
+     93760
+    ],
+    [
+     "17dac5414b902fea2c9a0d19ae9fa797716be10b9a85e085ae752a8d163142f3",
+     435232
     ],
     [
      "fe22b5586c9f57fd5d01c576ffd6a745a170b7ece7a0b7d53c321f84eb5aee15",
