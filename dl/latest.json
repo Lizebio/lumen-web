@@ -1,6 +1,6 @@
 {
- "versao": "0.10.6",
- "notas": "Classe escolhida agora vem certa em personagem novo; arco alinhado com a mira; novo editor visual de posição dos itens (Shift+F10)",
+ "versao": "0.10.7",
+ "notas": "Arqueiro com postura correta ao mirar (braço apontado para a mira, corda até o rosto); salvar no editor agora é definitivo: PC + pasta do jogo + servidor",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,12 +24,12 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "dad3578a3d564e6dad1b195195eaecba85e503da5c385a7f8351468297a60f22",
-   "tamanho": 483338816,
+   "sha256": "b54ecb2bbb408eb88c9ea5a3cad3b74be3d511f2b2480f4a765898307c4d449d",
+   "tamanho": 483339840,
    "pedacos": [
     [
-     "9b1bc165dcb2011612374136f8cfcd77ff899563ffd3c4e2cb31bea52b49aefd",
-     779776
+     "440dc7ac17b779b295b4c05be9d963ef1baffe97c57dcffcf3a1eca2dfcefdb2",
+     779840
     ],
     [
      "704cc8d7961ed1cfa8c91cf37d39bc9e670adbc857193857ce50bbb536989814",
@@ -1528,12 +1528,12 @@
      195648
     ],
     [
-     "6c83f38addd90b86a40f7a1ccbe8b0af0e1b8885de6e272395aa31e639d9dc71",
-     664064
+     "011f83e1b9a0663af81d9134801719c940d8d5ddc91661e1d12467b61b4dc7b3",
+     664448
     ],
     [
-     "6e5774f651b4dd91f64a139de48a3653d46bd0eecd2d35b0f716d67a928038b6",
-     394880
+     "c09574b30c7da9e068eeccc488cdbd73ed13cd7837a3fbf817b48645045be4d8",
+     395392
     ],
     [
      "a9c4061770ded093e7357ad021fe26fc7749e0a9c6a0f39c99dd104f901130f5",
@@ -1552,11 +1552,11 @@
      25280
     ],
     [
-     "8db38a8f2b3ef8a2972e98b73c1a4bf3d2bdd577e94f59eab0c9a7411008551b",
-     93760
+     "a2e0181f5e0df400fe169b148db57b2239742c2f0d2dcb724941a36b27d41695",
+     93824
     ],
     [
-     "17dac5414b902fea2c9a0d19ae9fa797716be10b9a85e085ae752a8d163142f3",
+     "2863336cc3ba8eefb33581193948160553e75de326eb9d78945006099273db84",
      435232
     ],
     [
