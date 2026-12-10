@@ -1,6 +1,6 @@
 {
- "versao": "0.10.1",
- "notas": "Revisão geral: Editor do Jogo com busca global, desfazer (Ctrl+Z), salvar (Ctrl+S), ver mudanças, importar, restaurar entrada, cópias de segurança, testar item e monstro, listas de escolha e dicas nos campos. Gestos: Shift+U volta e mostra a posição. Opções: versão instalada e atalhos de pastas. NPCs não respiram mais em sincronia. Correções de erros no registro e aviso quando o terreno avançado é desligado. Novas dicas e traduções.",
+ "versao": "0.10.2",
+ "notas": "Correções: kit da classe (arco etc.) no personagem novo offline; arco centrado na mão com a mão fechada no cabo; mira mais centralizada; sem quadriculado nas luzes (neblina volumétrica); sons sintetizados de golpe e monstro removidos; começo no Campo do Despertar, calmo e só com gosmas; combo misturado removido (Espada, Arco, Magia); Esc ou Shift+Tab solta o alvo. Movimento com mais peso e inércia; números de golpe menores; sem aviso de Executar e sem impulso no ar; mochila nova estilo painel de personagem (arrastar para equipar, clique direito para ações, detalhes ao passar o mouse).",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "ec15a42f8dd730a18a6ed64bd07a1c9036d93549daf378c7971975e23eed7dce",
-   "tamanho": 483310400,
+   "sha256": "f96215a9ba8a469e9b3980e30adb48973b011c6ec4d1b43354eb5650fcc6563e",
+   "tamanho": 483321504,
    "pedacos": [
     [
-     "469675c144f05aae28ddd7d7dc8fd2115bb82ab84c924ac319869bcfc426c013",
+     "72339077e9e2db91179412d844b1c8b86a6d16c13bfbbc901fea2af51c09bebe",
      779648
     ],
     [
@@ -1524,20 +1524,20 @@
      1152
     ],
     [
-     "cd8899f628eb07da8a37cb4c0f6b92fa81296fa225eae249d72b29330f9e4d07",
-     193408
+     "952f28ecd180506910e2b6d05e28123c366f28d5feb0d71adf5bd8da6bc7d8de",
+     195776
     ],
     [
      "c5ec1c282e69719afe31d19eaf34dabdfb1fe6af8c535ef31f18b46e3a0afff4",
      663680
     ],
     [
-     "8e709cf5f024682541b7a8a44234bf5758f3b2dd5ac99caa41f63aa5438c1151",
-     390688
+     "55c0b5d3ba4b814ed428c5d0007dcf585975921b73e36ff213b9784902fd76aa",
+     391488
     ],
     [
-     "c58794dff71c293d0ab9abdd0c18a151296719f3bfe524a3022d01b2e3df0fbc",
-     197472
+     "67f401ee4dc4c24d1c5246f72aa69e7bb40cbe89a32c1e7b7a2993d80ded1831",
+     197856
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1552,12 +1552,12 @@
      25056
     ],
     [
-     "bad2003d6fad2a99b4438b8f96aa19c1cb41e411dc1111185cbbca5b9b9ebea8",
-     509056
+     "be8f41f9684830d68df3d76dd1b9fd1c0a464b72f6e55b11aedb163782474bff",
+     516352
     ],
     [
-     "421ef4d339fe399bffb0875288f3031423c0b3d028a9182b98bcae35e2f3a7bf",
-     260960
+     "fe22b5586c9f57fd5d01c576ffd6a745a170b7ece7a0b7d53c321f84eb5aee15",
+     261216
     ]
    ]
   },
