@@ -1,6 +1,6 @@
 {
- "versao": "0.11.0",
- "notas": "Nova tela inicial; tutorial Primeiros Passos com a Guia Lia e primeiras missões; objetivo marcado na bússola, minimapa, mapa e com feixe de luz; zonas seguras nas vilas (monstros não atacam, vida volta rápido); muito mais monstros espalhados; mapa mais plano",
+ "versao": "0.11.1",
+ "notas": "HUD nova e linear (personagem e menu no alto à esquerda, mapa embaixo à direita, uma barra de ações só); troca de arma (X) só com arma equipada; magias só para quem usa magia; NPCs sem pose em cruz; conversa não repete; telas com explicação; editor de mapa: objeto não trava mais ao mover e Shift+botão direito apaga",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,11 +24,11 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "89aa9c8ef3b598deb30d622ea1eb9444799cf3e143eca59f7b13574750185ea2",
-   "tamanho": 483355808,
+   "sha256": "0cb80a487ea7294a1c3f5af9125a7e6209bfddd9733f0bd61b201f1571404380",
+   "tamanho": 483359744,
    "pedacos": [
     [
-     "dad3c191e5b15d930b90488cd3663516c70cb38a13fbd5028a1e588769eb4e71",
+     "1305c119716509a7e7feeb88895ec724a5f7cf55cca9483f366287f5839b9a02",
      779904
     ],
     [
@@ -1524,16 +1524,16 @@
      1152
     ],
     [
-     "9b1097e7aff99aca55c174b3fb5c77c685a2d7cc8c45152abf45356485e379c0",
-     197184
+     "7fe28e5fee728a985a18204d58390e8fc4080d9eba98da8e5a8185b11b1bf2cb",
+     198016
     ],
     [
-     "61f1e88e30a8c7ee201b05680452f8e4d5c2a00686991fea6a86b188c54211eb",
+     "6bd6b7be69957253af7b24105bb6958f9979b1f8ebe4ac63bfccdd475876056a",
      674016
     ],
     [
-     "55c40a96d3126809126f9143d87289f6d1b909492f14b0c19009cb61a9f81e67",
-     395616
+     "8512d0cf351f0c73853bede56db07886b444edcdcd353b2c2f49a2d955bff7d4",
+     396256
     ],
     [
      "6fce3490087de9a97c0653b98ff08d9305827512eb0be632deb3d4723067bd03",
@@ -1552,15 +1552,15 @@
      25280
     ],
     [
-     "a2e0181f5e0df400fe169b148db57b2239742c2f0d2dcb724941a36b27d41695",
-     93824
+     "d2c8d41215732aa78bfdef13338142913f4796585b121c5b95cb4672a01d2d8e",
+     95392
     ],
     [
-     "3a8c1fe237be70e9931cb944c5ebe86061ef238baaff590ef74583a0e141a46f",
-     438688
+     "541131c0ae5d1e394168060eb196e272a74943af6a3467107d748ceb0e7e8633",
+     439584
     ],
     [
-     "6e9a0c91b3d146d085a1faf4283efc0d6038a42aecad824624dfe4d060d71369",
+     "8a3aef248f94a5620208975ce4d1ad0600e4828d6ea8f36870cbb2c3dea4feaa",
      261792
     ]
    ]
