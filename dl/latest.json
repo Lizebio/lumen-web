@@ -1,6 +1,6 @@
 {
- "versao": "0.10.7",
- "notas": "Arqueiro com postura correta ao mirar (braço apontado para a mira, corda até o rosto); salvar no editor agora é definitivo: PC + pasta do jogo + servidor",
+ "versao": "0.11.0",
+ "notas": "Nova tela inicial; tutorial Primeiros Passos com a Guia Lia e primeiras missões; objetivo marcado na bússola, minimapa, mapa e com feixe de luz; zonas seguras nas vilas (monstros não atacam, vida volta rápido); muito mais monstros espalhados; mapa mais plano",
  "base": "https://lizebio.github.io/lumen-web/dl/c/",
  "arquivos": [
   {
@@ -24,20 +24,20 @@
   },
   {
    "nome": "VentosDeLumen.pck",
-   "sha256": "b54ecb2bbb408eb88c9ea5a3cad3b74be3d511f2b2480f4a765898307c4d449d",
-   "tamanho": 483339840,
+   "sha256": "89aa9c8ef3b598deb30d622ea1eb9444799cf3e143eca59f7b13574750185ea2",
+   "tamanho": 483355808,
    "pedacos": [
     [
-     "440dc7ac17b779b295b4c05be9d963ef1baffe97c57dcffcf3a1eca2dfcefdb2",
-     779840
+     "dad3c191e5b15d930b90488cd3663516c70cb38a13fbd5028a1e588769eb4e71",
+     779904
     ],
     [
      "704cc8d7961ed1cfa8c91cf37d39bc9e670adbc857193857ce50bbb536989814",
      1888
     ],
     [
-     "a303d61e033090a57be46e8b9b50de151a5a2f6f928768b34d075539e3d1e67e",
-     194880
+     "e6ea08f3aa092dc654af04b3b103beffde0de72f29277b9545b51c924850b136",
+     195008
     ],
     [
      "4237197e7230862f0418f85811197bf6e30f1f472fd3b68c9b6816a6a2edd284",
@@ -1524,20 +1524,20 @@
      1152
     ],
     [
-     "332a901689edad94e22a47dbb2de16576a6a4a3dac3baefd0014a9befa61918a",
-     195648
+     "9b1097e7aff99aca55c174b3fb5c77c685a2d7cc8c45152abf45356485e379c0",
+     197184
     ],
     [
-     "011f83e1b9a0663af81d9134801719c940d8d5ddc91661e1d12467b61b4dc7b3",
-     664448
+     "61f1e88e30a8c7ee201b05680452f8e4d5c2a00686991fea6a86b188c54211eb",
+     674016
     ],
     [
-     "c09574b30c7da9e068eeccc488cdbd73ed13cd7837a3fbf817b48645045be4d8",
-     395392
+     "55c40a96d3126809126f9143d87289f6d1b909492f14b0c19009cb61a9f81e67",
+     395616
     ],
     [
-     "a9c4061770ded093e7357ad021fe26fc7749e0a9c6a0f39c99dd104f901130f5",
-     198272
+     "6fce3490087de9a97c0653b98ff08d9305827512eb0be632deb3d4723067bd03",
+     198688
     ],
     [
      "a45b24df9e06b3d32268d8d8ab4457cf6eec34292697c8b47b4e5369a0a0e38f",
@@ -1556,12 +1556,12 @@
      93824
     ],
     [
-     "2863336cc3ba8eefb33581193948160553e75de326eb9d78945006099273db84",
-     435232
+     "3a8c1fe237be70e9931cb944c5ebe86061ef238baaff590ef74583a0e141a46f",
+     438688
     ],
     [
-     "fe22b5586c9f57fd5d01c576ffd6a745a170b7ece7a0b7d53c321f84eb5aee15",
-     261216
+     "6e9a0c91b3d146d085a1faf4283efc0d6038a42aecad824624dfe4d060d71369",
+     261792
     ]
    ]
   },
